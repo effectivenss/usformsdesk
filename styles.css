@@ -528,3 +528,47 @@ a.dl-card[href$=".html"] .dl-type { background: #f1f5f9; color: #334155; border-
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+/* ===== 맨 위로 가기 버튼 (우측 하단 고정) ===== */
+.back-to-top {
+  position: fixed;
+  right: 16px;
+  bottom: 20px;
+  z-index: 900;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, .26);
+  border-radius: 50%;
+  background: rgba(14, 37, 69, .88);
+  color: #fff;
+  font: inherit;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  -webkit-backdrop-filter: blur(10px) saturate(140%);
+  backdrop-filter: blur(10px) saturate(140%);
+  box-shadow: 0 10px 24px -10px rgba(14, 37, 69, .70), 0 2px 6px rgba(9, 18, 36, .18);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: opacity .22s ease, transform .22s ease, background-color .2s ease, box-shadow .2s ease;
+}
+.back-to-top.is-visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
+.back-to-top:hover,
+.back-to-top:focus-visible { background: #1d4ed8; box-shadow: 0 12px 26px -10px rgba(14, 37, 69, .70), 0 2px 6px rgba(9, 18, 36, .18); }
+.back-to-top:focus-visible { outline: 2px solid #1d4ed8; outline-offset: 2px; }
+.back-to-top span { display: block; line-height: 1; }
+@media (min-width: 768px) {
+  .back-to-top { right: 24px; bottom: 28px; }
+}
+@media print {
+  .back-to-top { display: none !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .back-to-top { transition: none; transform: none; }
+}
