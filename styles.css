@@ -572,3 +572,11 @@ a.dl-card[href$=".html"] .dl-type { background: #f1f5f9; color: #334155; border-
 @media (prefers-reduced-motion: reduce) {
   .back-to-top { transition: none; transform: none; }
 }
+
+/* ===== Reserved AdSense slots (hidden until approval; no space taken while hidden) ===== */
+.ad-slot { margin: 26px auto; text-align: center; }
+.ad-slot[hidden] { display: none !important; }
+.ad-slot:not([hidden]) { min-height: 250px; }
+@media (max-width: 640px) {
+  .ad-slot:not([hidden]) { min-height: 280px; }
+}
