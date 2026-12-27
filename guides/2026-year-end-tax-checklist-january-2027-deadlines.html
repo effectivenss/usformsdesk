@@ -576,8 +576,8 @@
     var priorTest = priorRate * tax2025;
     var required = Math.min(currentTest, priorTest);
     var paidTotal = withheld + paid;
-    var remaining = Math.max(0, required - paidTotal);
     var oweAfterWithholding = Math.max(0, tax2026 - withheld);
+    var remaining = oweAfterWithholding < 1000 ? 0 : Math.max(0, required - paidTotal);
 
     el('shCurrent').textContent = money(currentTest);
     el('shPrior').textContent = money(priorTest);
@@ -588,9 +588,13 @@
     el('shRequired').textContent = money(required);
     el('shPaidTotal').textContent = money(paidTotal);
     el('shRemaining').textContent = money(remaining);
-    el('shRuleNote').textContent = currentTest <= priorTest
-      ? 'Smaller option: 90% of your 2026 tax'
-      : 'Smaller option: ' + (priorRate === 1.10 ? '110%' : '100%') + ' of your 2025 tax';
+    if (oweAfterWithholding < 1000) {
+      el('shRuleNote').textContent = 'Expected balance after withholding is under $1,000';
+    } else {
+      el('shRuleNote').textContent = currentTest <= priorTest
+        ? 'Smaller option: 90% of your 2026 tax'
+        : 'Smaller option: ' + (priorRate === 1.10 ? '110%' : '100%') + ' of your 2025 tax';
+    }
 
     var statusEl = el('shStatusText');
     if (oweAfterWithholding < 1000) {
