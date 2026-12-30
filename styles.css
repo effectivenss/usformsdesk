@@ -745,9 +745,6 @@ a.dl-card[href$=".html"] .dl-type { background: #f1f5f9; color: #334155; border-
   list-style: none;
   margin: 0;
   padding: 0;
-  max-height: 440px;
-  overflow-y: auto;
-  overscroll-behavior: contain;
 }
 .ss-result { margin: 0; padding: 0; }
 .ss-result + .ss-result { border-top: 1px solid var(--border); }
@@ -846,7 +843,6 @@ a.dl-card[href$=".html"] .dl-type { background: #f1f5f9; color: #334155; border-
   .ss-result-title { font-size: 15.5px; }
   .ss-result-link { padding: 10px 2px 12px; }
   .ss-block-results { padding: 12px 12px 6px; }
-  .ss-results { max-height: 380px; }
   .hero-quick { margin-top: 20px; }
   .hero-quick-links { gap: 7px; }
   .hero-quick-links a { padding: 8px 14px; font-size: 13.5px; }
