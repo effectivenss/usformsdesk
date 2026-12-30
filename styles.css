@@ -814,23 +814,22 @@ a.dl-card[href$=".html"] .dl-type { background: #f1f5f9; color: #334155; border-
   align-items: center;
   justify-content: center;
   min-height: 44px;
-  padding: 8px 16px;
+  padding: 8px 18px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, .10);
-  border: 1px solid rgba(255, 255, 255, .28);
-  color: #fff;
-  font-size: .84rem;
-  font-weight: 600;
+  background: #fff;
+  border: 1px solid #fff;
+  color: var(--navy);
+  font-size: .86rem;
+  font-weight: 700;
   letter-spacing: 0;
   line-height: 1.25;
   white-space: nowrap;
   text-decoration: none;
-  -webkit-backdrop-filter: blur(4px);
-  backdrop-filter: blur(4px);
+  box-shadow: 0 8px 18px -10px rgba(2, 8, 23, .65);
   transition: background-color .15s ease, border-color .15s ease, color .15s ease, transform .15s ease;
 }
 .hero-quick-links a:hover,
-.hero-quick-links a:focus-visible { background: #fff; border-color: #fff; color: #0c1d36; transform: translateY(-1px); }
+.hero-quick-links a:focus-visible { background: var(--royal-50); border-color: var(--royal-50); color: var(--navy-700); transform: translateY(-1px); }
 .hero-quick-links a:focus-visible { outline: 2px solid #7fb3ff; outline-offset: 3px; }
 .hero-quick-links a:active { transform: translateY(0); }
 
