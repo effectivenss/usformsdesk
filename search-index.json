@@ -1,0 +1,549 @@
+[
+ {
+  "id": "contractor-tax-calc",
+  "type": "calculator",
+  "type_label": "Calculator",
+  "title": "1099 Contractor Tax Calculator 2026 — Self-Employment Tax & Quarterly Estimated Payment Estimator",
+  "summary": "Free 2026 1099 independent contractor tax calculator. Estimate self-employment tax (15.3%, 92.35% net earnings, $184,500 Social Security wage base), federal income tax, and your quarterly estimated payment.",
+  "category": "Calculators",
+  "category_slug": "calculators",
+  "tags": [
+   "1099",
+   "Calculator",
+   "Self-Employment Tax",
+   "Quarterly Estimated Tax",
+   "Freelancer Tax"
+  ],
+  "keywords": [
+   "1099 tax calculator",
+   "self-employment tax calculator",
+   "quarterly estimated tax calculator",
+   "estimated tax payments",
+   "15.3% self-employment tax",
+   "92.35% net earnings",
+   "Social Security wage base",
+   "1099 contractor",
+   "freelancer tax estimate",
+   "SE tax",
+   "Q4 estimated tax",
+   "1099 vs W-2"
+  ],
+  "url": "/calculators/contractor-tax-calc.html"
+ },
+ {
+  "id": "rental-notice-to-vacate",
+  "type": "form",
+  "type_label": "State form",
+  "title": "Free 30/60-Day Lease Notice to Vacate Templates (CA, TX, FL, NY, IL)",
+  "summary": "Free state-specific notice to vacate templates for California, Texas, Florida, New York, and Illinois. Correct 30/60/90-day rules by state, a deadline calculator, DOCX, XLSX, PDF, and print versions.",
+  "category": "State Forms",
+  "category_slug": "forms",
+  "tags": [
+   "Notice to Vacate",
+   "Lease",
+   "Landlord",
+   "Rental",
+   "State Forms",
+   "Templates"
+  ],
+  "keywords": [
+   "notice to vacate",
+   "lease notice",
+   "30 day notice",
+   "60 day notice",
+   "90 day notice",
+   "month-to-month tenancy",
+   "notice to vacate California",
+   "notice to vacate Texas",
+   "notice to vacate Florida",
+   "notice to vacate New York",
+   "notice to vacate Illinois",
+   "landlord form",
+   "renter notice",
+   "notice to vacate template",
+   "DOCX",
+   "XLSX",
+   "PDF",
+   "deadline calculator"
+  ],
+  "url": "/forms/rental-notice-to-vacate.html"
+ },
+ {
+  "id": "print-notice-to-vacate",
+  "type": "print",
+  "type_label": "Printable form",
+  "title": "Printable Notice to Vacate Templates — CA, TX, FL, NY, IL (Print Page)",
+  "summary": "Print-ready notice to vacate templates for California, Texas, Florida, New York, and Illinois.",
+  "category": "State Forms",
+  "category_slug": "forms",
+  "tags": [
+   "Notice to Vacate",
+   "Lease",
+   "Printable",
+   "State Forms"
+  ],
+  "keywords": [
+   "printable notice to vacate",
+   "print notice to vacate",
+   "notice to vacate template",
+   "month-to-month tenancy notice",
+   "non-renewal notice",
+   "notice of termination",
+   "California notice",
+   "Texas notice",
+   "Florida notice",
+   "New York notice",
+   "Illinois notice",
+   "print page"
+  ],
+  "url": "/forms/print-notice-to-vacate.html"
+ },
+ {
+  "id": "print-w9-checklist",
+  "type": "print",
+  "type_label": "Printable form",
+  "title": "Printable W-9 Onboarding Checklist for 1099 Contractors (2026–2027)",
+  "summary": "Print-ready W-9 onboarding checklist for hiring 1099 contractors: line-by-line checks, line 3a classification, TIN matching, the $2,000 (2026) / $2,100 (2027) threshold, and 24% backup withholding.",
+  "category": "State Forms",
+  "category_slug": "forms",
+  "tags": [
+   "W-9",
+   "Printable",
+   "1099 Contractors",
+   "Backup Withholding",
+   "TIN Matching"
+  ],
+  "keywords": [
+   "printable w-9 checklist",
+   "w-9 onboarding checklist",
+   "w-9 form",
+   "form w-9",
+   "line 3a",
+   "LLC line 3a",
+   "TIN matching",
+   "backup withholding",
+   "24% backup withholding",
+   "1099-NEC threshold",
+   "W-8BEN",
+   "print page"
+  ],
+  "url": "/forms/print-w9-checklist.html"
+ },
+ {
+  "id": "print-first-employee-checklist",
+  "type": "print",
+  "type_label": "Printable form",
+  "title": "Printable First Employee Hiring Checklist (2027) — EIN, Form I-9, W-4 & New Hire Steps",
+  "summary": "Print-ready first employee hiring checklist: EIN, state accounts, Form I-9 deadlines, 2027 Form W-4, new hire reporting within 20 days, workers' compensation, and 2027 payroll figures.",
+  "category": "State Forms",
+  "category_slug": "forms",
+  "tags": [
+   "Hiring",
+   "Printable",
+   "EIN",
+   "Form I-9",
+   "Form W-4",
+   "Payroll"
+  ],
+  "keywords": [
+   "printable hiring checklist",
+   "first employee checklist",
+   "new hire checklist",
+   "EIN",
+   "Form I-9",
+   "Form W-4",
+   "new hire reporting",
+   "workers compensation",
+   "payroll",
+   "2027 payroll",
+   "print page"
+  ],
+  "url": "/forms/print-first-employee-checklist.html"
+ },
+ {
+  "id": "1099-vs-w2-tax-guide",
+  "type": "guide",
+  "type_label": "Guide",
+  "title": "1099 vs. W-2 Tax Guide (Plain English + Quick Estimator)",
+  "summary": "1099 contractor vs W-2 employee taxes explained in plain English: the 15.3% self-employment tax, what you can deduct, quarterly estimated payments, 2026 thresholds, and the best accounting software for freelancers.",
+  "category": "Legal & Tax Guides",
+  "category_slug": "guides",
+  "tags": [
+   "1099",
+   "W-2",
+   "Self-Employment Tax",
+   "Freelancers",
+   "Tax Guide"
+  ],
+  "keywords": [
+   "1099 vs W-2",
+   "1099 vs W2",
+   "independent contractor",
+   "employee or contractor",
+   "self-employment tax",
+   "15.3% self-employment tax",
+   "quarterly estimated tax",
+   "tax deductions",
+   "1099 tax",
+   "freelancer tax",
+   "contractor classification",
+   "accounting software"
+  ],
+  "url": "/guides/1099-vs-w2-tax-guide.html"
+ },
+ {
+  "id": "2026-year-end-tax-checklist",
+  "type": "guide",
+  "type_label": "Guide",
+  "title": "2026 Year-End Tax Checklist: 1099-NEC, W-2 & Q4 Estimated Tax Deadlines (January 2027)",
+  "summary": "2026 year-end tax checklist for freelancers and small businesses: January 15, 2027 Q4 estimated tax deadline, February 1, 2027 1099-NEC and W-2 deadline, the $2,000 reporting threshold, late-filing penalties, and a safe-harbor calculator.",
+  "category": "Legal & Tax Guides",
+  "category_slug": "guides",
+  "tags": [
+   "1099-NEC",
+   "W-2",
+   "Year-End Deadlines",
+   "Quarterly Estimated Tax",
+   "Tax Checklist"
+  ],
+  "keywords": [
+   "year-end tax checklist",
+   "1099-NEC deadline",
+   "W-2 deadline",
+   "Q4 estimated tax",
+   "January 15 2027",
+   "February 1 2027",
+   "safe harbor",
+   "estimated tax penalty",
+   "late filing penalty",
+   "tax filing deadlines",
+   "2026 tax year",
+   "Form 1040"
+  ],
+  "url": "/guides/2026-year-end-tax-checklist-january-2027-deadlines.html"
+ },
+ {
+  "id": "best-payroll-software",
+  "type": "saas",
+  "type_label": "Software comparison",
+  "title": "Best Payroll Software for Small Businesses & 1099s: 2027 Pricing Comparison (Official)",
+  "summary": "Patriot $37 + $5, Square $35 + $6, Wave $40 + $6, Gusto $49 + $6, OnPay $49 + $6 and QuickBooks $50 + $7 — official 2027 prices, 1099-only plans from $6 per contractor, and a cost calculator.",
+  "category": "SaaS Reviews",
+  "category_slug": "saas",
+  "tags": [
+   "Payroll",
+   "Payroll Software",
+   "SaaS Reviews",
+   "Small Business",
+   "1099 Contractors",
+   "Pricing"
+  ],
+  "keywords": [
+   "payroll software",
+   "best payroll software",
+   "small business payroll",
+   "1099 payroll",
+   "contractor payroll",
+   "Gusto pricing",
+   "Square Payroll",
+   "Patriot Software",
+   "Wave Payroll",
+   "OnPay",
+   "QuickBooks Payroll",
+   "payroll cost calculator",
+   "2027 payroll prices",
+   "payroll software comparison"
+  ],
+  "url": "/guides/best-payroll-software-small-business-1099-2027.html"
+ },
+ {
+  "id": "best-tax-software",
+  "type": "saas",
+  "type_label": "Software comparison",
+  "title": "Best Tax Software for 1099 Freelancers: 2027 Pricing Comparison (Official)",
+  "summary": "Cash App Taxes $0, FreeTaxUSA $0 + $15.99/state, TaxSlayer $19.99, TaxAct $79.99, H&R Block $85 and TurboTax $99 — official federal and state prices checked December 30, 2026, with a cost calculator.",
+  "category": "SaaS Reviews",
+  "category_slug": "saas",
+  "tags": [
+   "Tax Software",
+   "1099",
+   "SaaS Reviews",
+   "Freelancers",
+   "Pricing"
+  ],
+  "keywords": [
+   "tax software",
+   "best tax software",
+   "1099 tax software",
+   "freelancer tax software",
+   "self-employed tax software",
+   "TurboTax",
+   "H&R Block",
+   "FreeTaxUSA",
+   "TaxAct",
+   "TaxSlayer",
+   "Cash App Taxes",
+   "tax software cost calculator",
+   "2027 tax software prices",
+   "tax software comparison"
+  ],
+  "url": "/guides/best-tax-software-1099-freelancers-2027.html"
+ },
+ {
+  "id": "first-employee-hiring-checklist",
+  "type": "guide",
+  "type_label": "Guide",
+  "title": "First Employee Hiring Checklist: EIN, Form I-9, W-4 & New Hire Steps (2027 Guide)",
+  "summary": "First employee hiring checklist for 2027: EIN, state payroll accounts, Form I-9 in 3 business days, Form W-4 (2027), new hire reporting in 20 days, workers' comp, FLSA pay rules, and a free deadline calculator.",
+  "category": "Legal & Tax Guides",
+  "category_slug": "guides",
+  "tags": [
+   "Hiring",
+   "EIN",
+   "Form I-9",
+   "Form W-4",
+   "Payroll",
+   "Checklist"
+  ],
+  "keywords": [
+   "first employee hiring checklist",
+   "hiring checklist",
+   "first employee",
+   "EIN",
+   "employer identification number",
+   "Form I-9",
+   "Form W-4",
+   "new hire reporting",
+   "workers compensation",
+   "state payroll accounts",
+   "FLSA",
+   "hiring deadline calculator",
+   "2027 payroll"
+  ],
+  "url": "/guides/first-employee-hiring-checklist.html"
+ },
+ {
+  "id": "llc-cost-ca-tx-fl",
+  "type": "guide",
+  "type_label": "Guide",
+  "title": "LLC Cost in California vs Texas vs Florida: 2027 Formation & Ongoing Fee Comparison (Calculator)",
+  "summary": "What an LLC costs to form and keep in California, Texas, and Florida in 2027: filing fees, California's $400 first-year tax, Florida's $138.75 annual report, registered-agent costs, 1-, 3-, and 5-year totals, and a calculator.",
+  "category": "Legal & Tax Guides",
+  "category_slug": "guides",
+  "tags": [
+   "LLC",
+   "LLC Cost",
+   "California",
+   "Texas",
+   "Florida",
+   "Registered Agent"
+  ],
+  "keywords": [
+   "LLC cost",
+   "California LLC cost",
+   "Texas LLC cost",
+   "Florida LLC cost",
+   "LLC filing fee",
+   "LLC annual fee",
+   "California franchise tax",
+   "Florida annual report",
+   "registered agent",
+   "LLC calculator",
+   "5-year LLC cost",
+   "form an LLC"
+  ],
+  "url": "/guides/llc-cost-california-texas-florida-2027.html"
+ },
+ {
+  "id": "llc-cost-wy-vs-de",
+  "type": "guide",
+  "type_label": "Guide",
+  "title": "LLC Cost in Wyoming vs Delaware: Best State for Online Businesses? (2027 Fees & Calculator)",
+  "summary": "Wyoming LLCs cost $100 to form and $60 a year; Delaware LLCs $110 and $400 a year. Compare 5-year totals, registered-agent and foreign-registration costs.",
+  "category": "Legal & Tax Guides",
+  "category_slug": "guides",
+  "tags": [
+   "LLC",
+   "LLC Cost",
+   "Wyoming",
+   "Delaware",
+   "Registered Agent"
+  ],
+  "keywords": [
+   "Wyoming LLC cost",
+   "Delaware LLC cost",
+   "Wyoming vs Delaware LLC",
+   "LLC cost",
+   "LLC annual fee",
+   "registered agent",
+   "foreign qualification",
+   "LLC filing fee",
+   "best state for LLC",
+   "online business LLC",
+   "LLC calculator",
+   "5-year LLC cost"
+  ],
+  "url": "/guides/llc-cost-wyoming-vs-delaware-2027.html"
+ },
+ {
+  "id": "llc-formation-checklist",
+  "type": "guide",
+  "type_label": "Guide",
+  "title": "LLC Formation Checklist & State Filing Fees (2026): CA, TX, FL, NY & IL",
+  "summary": "What it costs to form an LLC and keep it active in five states — official filing fees, annual reports, franchise taxes — plus a formation checklist and a 1-year / 5-year cost calculator.",
+  "category": "Legal & Tax Guides",
+  "category_slug": "guides",
+  "tags": [
+   "LLC",
+   "Formation Checklist",
+   "State Filing Fees",
+   "California",
+   "Texas",
+   "Florida",
+   "New York",
+   "Illinois"
+  ],
+  "keywords": [
+   "LLC formation checklist",
+   "LLC filing fees",
+   "how to form an LLC",
+   "LLC state fees",
+   "LLC annual report",
+   "franchise tax",
+   "California LLC fee",
+   "Texas LLC fee",
+   "Florida LLC fee",
+   "New York LLC fee",
+   "Illinois LLC fee",
+   "LLC cost calculator"
+  ],
+  "url": "/guides/llc-formation-checklist-5-states.html"
+ },
+ {
+  "id": "w9-form-checklist",
+  "type": "guide",
+  "type_label": "Guide",
+  "title": "W-9 Form Checklist for Hiring 1099 Contractors (2026–2027 Rules)",
+  "summary": "W-9 form checklist for hiring 1099 contractors: line-by-line checks, the 2026 $2,000 and 2027 $2,100 1099-NEC threshold, 24% backup withholding, TIN matching, W-8BEN for foreign contractors, and a free onboarding checker.",
+  "category": "Legal & Tax Guides",
+  "category_slug": "guides",
+  "tags": [
+   "W-9",
+   "1099 Contractors",
+   "Backup Withholding",
+   "TIN Matching",
+   "Form W-9"
+  ],
+  "keywords": [
+   "W-9",
+   "w-9 form",
+   "w-9 checklist",
+   "form w-9",
+   "line 3a",
+   "LLC line 3a",
+   "TIN matching",
+   "backup withholding",
+   "24% backup withholding",
+   "1099-NEC threshold",
+   "W-8BEN",
+   "CP2100",
+   "1099 contractor",
+   "w9 checker"
+  ],
+  "url": "/guides/w9-form-checklist-1099-contractors-2026-2027.html"
+ },
+ {
+  "id": "hub-calculators",
+  "type": "hub",
+  "type_label": "Desk hub",
+  "title": "Calculators — US Tax & Business Calculators",
+  "summary": "Free US tax and business calculators for freelancers, contractors, and small businesses — 2026 IRS figures, the formula shown, and official sources linked.",
+  "category": "Calculators",
+  "category_slug": "calculators",
+  "tags": [
+   "Calculators",
+   "Desk Hub",
+   "Tax Calculator"
+  ],
+  "keywords": [
+   "calculators",
+   "tax calculator",
+   "business calculator",
+   "1099 calculator",
+   "self-employment tax calculator"
+  ],
+  "url": "/calculators/"
+ },
+ {
+  "id": "hub-forms",
+  "type": "hub",
+  "type_label": "Desk hub",
+  "title": "State Forms — Ready-to-Use Legal & Rental Templates",
+  "summary": "Ready-to-use US state forms and legal templates: notice to vacate for CA, TX, FL, NY, and IL, printable checklists, and DOCX, XLSX, and PDF downloads.",
+  "category": "State Forms",
+  "category_slug": "forms",
+  "tags": [
+   "State Forms",
+   "Desk Hub",
+   "Templates",
+   "Printable"
+  ],
+  "keywords": [
+   "state forms",
+   "legal templates",
+   "rental templates",
+   "notice to vacate",
+   "printable checklists",
+   "form templates"
+  ],
+  "url": "/forms/"
+ },
+ {
+  "id": "hub-saas",
+  "type": "hub",
+  "type_label": "Desk hub",
+  "title": "SaaS Reviews — Tax, Payroll & LLC Software Comparisons",
+  "summary": "Plain comparisons of US tax, payroll, and LLC business software with official prices checked on each provider's page, cost calculators, and 1099-only plans.",
+  "category": "SaaS Reviews",
+  "category_slug": "saas",
+  "tags": [
+   "SaaS Reviews",
+   "Desk Hub",
+   "Payroll Software",
+   "Tax Software"
+  ],
+  "keywords": [
+   "SaaS reviews",
+   "software comparisons",
+   "payroll software",
+   "tax software",
+   "LLC software",
+   "business software pricing"
+  ],
+  "url": "/saas/"
+ },
+ {
+  "id": "hub-guides",
+  "type": "hub",
+  "type_label": "Desk hub",
+  "title": "Legal & Tax Guides — Step-by-Step Official Guides",
+  "summary": "Step-by-step US legal and tax guides for freelancers, renters, and small businesses: 1099 vs W-2, LLC costs, hiring, W-9, and year-end deadlines.",
+  "category": "Legal & Tax Guides",
+  "category_slug": "guides",
+  "tags": [
+   "Legal & Tax Guides",
+   "Desk Hub",
+   "Guides"
+  ],
+  "keywords": [
+   "legal guides",
+   "tax guides",
+   "1099",
+   "LLC",
+   "W-9",
+   "hiring",
+   "year-end taxes"
+  ],
+  "url": "/guides/"
+ }
+]
