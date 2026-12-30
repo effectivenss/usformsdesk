@@ -575,22 +575,27 @@
     var priorRate = (agi2025 > 150000 || (status === 'mfs' && agi2025 > 75000)) ? 1.10 : 1.00;
     var currentTest = 0.90 * tax2026;
     var priorTest = priorRate * tax2025;
-    var required = Math.min(currentTest, priorTest);
+    var hasPrior = tax2025 > 0;
+    var required = hasPrior ? Math.min(currentTest, priorTest) : currentTest;
     var paidTotal = withheld + paid;
     var oweAfterWithholding = Math.max(0, tax2026 - withheld);
     var remaining = oweAfterWithholding < 1000 ? 0 : Math.max(0, required - paidTotal);
 
     el('shCurrent').textContent = money(currentTest);
     el('shPrior').textContent = money(priorTest);
-    el('shPriorLabel').textContent = (priorRate === 1.10 ? '110%' : '100%') + ' of 2025 tax';
-    el('shPriorNote').textContent = priorRate === 1.10
-      ? '2025 AGI over ' + (status === 'mfs' ? '$75,000' : '$150,000')
-      : '2025 AGI at or below ' + (status === 'mfs' ? '$75,000' : '$150,000');
+    el('shPriorLabel').textContent = hasPrior ? ((priorRate === 1.10 ? '110%' : '100%') + ' of 2025 tax') : 'No 2025 tax entered';
+    el('shPriorNote').textContent = !hasPrior
+      ? 'Using the 90% of 2026 tax test only'
+      : (priorRate === 1.10
+        ? '2025 AGI over ' + (status === 'mfs' ? '$75,000' : '$150,000')
+        : '2025 AGI at or below ' + (status === 'mfs' ? '$75,000' : '$150,000'));
     el('shRequired').textContent = money(required);
     el('shPaidTotal').textContent = money(paidTotal);
     el('shRemaining').textContent = money(remaining);
     if (oweAfterWithholding < 1000) {
       el('shRuleNote').textContent = 'Expected balance after withholding is under $1,000';
+    } else if (!hasPrior) {
+      el('shRuleNote').textContent = 'No 2025 tax entered: 90% of your 2026 tax';
     } else {
       el('shRuleNote').textContent = currentTest <= priorTest
         ? 'Smaller option: 90% of your 2026 tax'

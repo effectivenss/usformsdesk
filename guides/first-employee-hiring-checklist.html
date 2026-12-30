@@ -53,6 +53,9 @@
       .hire-check { padding: 10px 11px; }
       .hire-actions .btn { flex: 1 1 auto; text-align: center; }
     }
+    @media (min-width: 721px) {
+      .calc-grid.three .field select { font-size: .94rem; padding: 10px 8px; }
+    }
   </style>
   <script type="application/ld+json">
   {
@@ -426,16 +429,16 @@
             <div class="field">
               <label for="hireState">New hire reporting state</label>
               <select id="hireState">
-                <option value="20" selected>Federal default — 20 days</option>
-                <option value="7">Alabama — 7 days</option>
-                <option value="7">Maine — 7 days</option>
-                <option value="10">Georgia — 10 days</option>
-                <option value="10">Vermont — 10 days</option>
-                <option value="14">Massachusetts — 14 days</option>
-                <option value="14">Rhode Island — 14 days</option>
-                <option value="14">West Virginia — 14 days</option>
-                <option value="15">Iowa — 15 days</option>
-                <option value="15">Mississippi — 15 days</option>
+                <option value="20" selected>Federal default (20 days)</option>
+                <option value="7">Alabama (7 days)</option>
+                <option value="7">Maine (7 days)</option>
+                <option value="10">Georgia (10 days)</option>
+                <option value="10">Vermont (10 days)</option>
+                <option value="14">Massachusetts (14 days)</option>
+                <option value="14">Rhode Island (14 days)</option>
+                <option value="14">West Virginia (14 days)</option>
+                <option value="15">Iowa (15 days)</option>
+                <option value="15">Mississippi (15 days)</option>
               </select>
               <span class="hint">States with a shorter deadline than 20 days are listed; otherwise use the federal default.</span>
             </div>
@@ -971,10 +974,10 @@
     if (!startEl || !stateEl) return;
     var start = parseDate(startEl.value);
     var sel = stateEl.options[stateEl.selectedIndex];
-    var stateText = sel ? sel.textContent : 'Federal default — 20 days';
+    var stateText = sel ? sel.textContent : 'Federal default (20 days)';
     var days = parseInt(stateEl.value, 10);
     if (!isFinite(days) || days <= 0) days = 20;
-    var stateName = stateText.split(' — ')[0];
+    var stateName = stateText.replace(/\s*[\(—].*$/, '').trim() || 'Federal default';
     var everify = !!(everifyEl && everifyEl.checked);
 
     if (!start) {

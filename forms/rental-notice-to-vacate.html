@@ -19,6 +19,13 @@
   <meta name="theme-color" content="#0b2545">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="stylesheet" href="/styles.css?v=20261227b">
+  <style>
+    @media (min-width: 721px) {
+      .article-body table.data-table { font-size: .84rem; }
+      .article-body .data-table th, .article-body .data-table td { padding: 9px 10px; }
+      .article-body .data-table thead th { white-space: normal; font-size: .68rem; letter-spacing: .05em; line-height: 1.25; }
+    }
+  </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XS7MWDTMPP"></script>
 <script>
@@ -62,23 +69,23 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "How many days' notice does a landlord need to give to end a month-to-month lease?",
-        "acceptedAnswer": { "@type": "Answer", "text": "It depends on the state. California requires 60 days if the tenant has lived there for a year or more (30 days if less than a year). Texas requires one month after notice is given. Florida requires at least 30 days before the end of a monthly period. New York requires 30, 60, or 90 days depending on how long the tenant has occupied the unit. Illinois requires 30 days for a month-to-month tenancy, with longer local rules in Chicago and parts of Cook County." }
+        "name": "What is the difference between a notice to vacate and an eviction notice?",
+        "acceptedAnswer": { "@type": "Answer", "text": "A notice to vacate (also called a notice to quit or notice of termination) is a warning letter that ends the tenancy on a set date. It is not a court order. If the tenant does not leave by that date, the landlord must file an eviction case in court. Only a court order and a sheriff or marshal can actually remove the tenant." }
       },
       {
         "@type": "Question",
-        "name": "Does a notice to vacate have to be in writing?",
-        "acceptedAnswer": { "@type": "Answer", "text": "In all five states covered here, yes — the statutes refer to written notice. Even where a state does not prescribe a specific form, written notice that states the termination date and is delivered in a provable way is the safe approach." }
+        "name": "Can I email or text the notice?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Not unless your lease or local law allows it. The state rules above require written notice delivered in a specified way (personal delivery, posting, or certified mail). Email and text are hard to prove and may not satisfy the statute." }
       },
       {
         "@type": "Question",
-        "name": "Can a landlord change the locks or shut off utilities instead of filing an eviction?",
-        "acceptedAnswer": { "@type": "Answer", "text": "No. Self-help evictions such as lockouts or utility shutoffs are illegal in these states. If the tenant does not move out after a valid notice, the landlord must file an eviction case in court, and only a sheriff or marshal can carry out a court-ordered eviction." }
+        "name": "How do I count the days?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Do not count the day you serve the notice; start counting the next calendar day, and the notice period must expire before the termination date. The calculator uses a simple subtraction (move-out date minus the notice period) to give you the last safe serve date, which leaves a full day of margin. When a due date falls on a weekend, serve earlier rather than later." }
       },
       {
         "@type": "Question",
-        "name": "Do these templates work for a fixed-term lease?",
-        "acceptedAnswer": { "@type": "Answer", "text": "No. These templates are for month-to-month or other periodic tenancies without a specific end date. A fixed-term lease normally ends on its own date; rules for non-renewal, rent increases, or just-cause protection may apply and are often different." }
+        "name": "Does the lease override the state rule?",
+        "acceptedAnswer": { "@type": "Answer", "text": "If the lease requires a longer notice period than the statute, the longer period generally controls. If the lease allows a shorter period, it may still be unenforceable where the law sets a minimum or requires a specific form. Read the notice clause and any city ordinance before relying on the state minimum." }
       }
     ]
   }
@@ -163,13 +170,13 @@
             </div>
             <div class="field">
               <label for="moveOut">Desired move-out / end date</label>
-              <input id="moveOut" type="date" value="2026-03-01">
+              <input id="moveOut" type="date" value="2027-03-01">
             </div>
             <div class="field">
               <label for="tenure">How long has the tenant lived there?</label>
               <select id="tenure">
                 <option value="under1" selected>Less than 1 year</option>
-                <option value="1to2">1 year to less than 2 years</option>
+                <option value="1to2">1 to under 2 years</option>
                 <option value="2plus">2 years or more</option>
               </select>
               <span class="hint">Changes the notice period in CA and NY only</span>
@@ -179,13 +186,13 @@
             <div class="result-hero">
               <div>
                 <p class="result-label">Serve the notice on or before</p>
-                <p class="result-value" id="serveBy">Monday, December 30, 2025</p>
-                <p class="result-sub" id="serveBySub">California · 60 days' notice · for a March 1, 2026 move-out</p>
+                <p class="result-value" id="serveBy">Saturday, January 30, 2027</p>
+                <p class="result-sub" id="serveBySub">California · 30 days' notice · for a March 1, 2027 move-out</p>
               </div>
               <div>
                 <p class="result-label">Notice period required</p>
-                <p class="result-value" id="noticePeriod">60 days</p>
-                <p class="result-sub" id="noticeCite">Cal. Civ. Code § 1946.1(b)</p>
+                <p class="result-value" id="noticePeriod">30 days</p>
+                <p class="result-sub" id="noticeCite">Cal. Civ. Code § 1946.1(c)</p>
               </div>
             </div>
             <div id="calcNote" class="callout" style="margin:14px 0 0"></div>

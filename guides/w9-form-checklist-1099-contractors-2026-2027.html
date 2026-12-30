@@ -23,6 +23,14 @@
   <meta name="theme-color" content="#0b2545">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="stylesheet" href="/styles.css?v=20261227b">
+  <style>
+    @media (min-width: 721px) {
+      .calc-grid.three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 420px) {
+      .field select { font-size: .94rem; }
+    }
+  </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XS7MWDTMPP"></script>
 <script>
@@ -68,7 +76,7 @@
       {
         "@type": "Question",
         "name": "Is there a new Form W-9 for 2026?",
-        "acceptedAnswer": { "@type": "Answer", "text": "No. The current revision is Form W-9 (Rev. March 2024), which is the version IRS.gov links to as of December 2026. The IRS has posted an early-release draft of a June 2026 revision that adds a digital-asset broker certification, but the draft is marked “not for filing.” Keep using the March 2024 form." }
+        "acceptedAnswer": { "@type": "Answer", "text": "No. The current revision is Form W-9 (Rev. March 2024), the version IRS.gov links to as of December 2026. The IRS has posted an early-release draft of a June 2026 revision that adds a digital-asset broker certification, but it is stamped “draft — not for filing.” Keep using the March 2024 form." }
       },
       {
         "@type": "Question",
@@ -316,19 +324,19 @@
             <div class="field">
               <label for="w9Year">Payment year</label>
               <select id="w9Year">
-                <option value="2026" selected>2026 — 1099 due Feb 1, 2027</option>
-                <option value="2027">2027 — 1099 due Jan 31, 2028</option>
+                <option value="2026" selected>2026 — due Feb 1, 2027</option>
+                <option value="2027">2027 — due Jan 31, 2028</option>
               </select>
             </div>
             <div class="field">
               <label for="w9Type">Contractor type</label>
               <select id="w9Type">
-                <option value="individual" selected>Individual / sole proprietor (U.S.)</option>
+                <option value="individual" selected>Individual / sole proprietor</option>
                 <option value="smllc">Single-member LLC (disregarded)</option>
-                <option value="partnership">Partnership or multi-member LLC (P)</option>
+                <option value="partnership">Partnership / multi-member LLC</option>
                 <option value="scorp">S corporation (or LLC as S corp)</option>
                 <option value="ccorp">C corporation (or LLC as C corp)</option>
-                <option value="exempt">Nonprofit / tax-exempt organization</option>
+                <option value="exempt">Nonprofit / tax-exempt</option>
                 <option value="foreign">Foreign individual or entity</option>
               </select>
             </div>
@@ -342,10 +350,10 @@
             <div class="field">
               <label for="w9Status">W-9 and TIN status</label>
               <select id="w9Status">
-                <option value="valid" selected>Signed W-9 on file — name &amp; TIN matched</option>
-                <option value="noMatch">Signed W-9 on file — not checked with TIN Matching yet</option>
-                <option value="missing">No W-9, or the TIN is missing</option>
-                <option value="cp2100">IRS sent a CP2100 / CP2100A notice (TIN mismatch)</option>
+                <option value="valid" selected>Signed W-9 — name/TIN matched</option>
+                <option value="noMatch">Signed W-9 — TIN not checked yet</option>
+                <option value="missing">No W-9, or TIN missing</option>
+                <option value="cp2100">CP2100 notice (TIN mismatch)</option>
               </select>
             </div>
             <div class="field">

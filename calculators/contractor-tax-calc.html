@@ -63,23 +63,28 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "How much is self-employment tax for a 1099 contractor in 2026?",
-        "acceptedAnswer": { "@type": "Answer", "text": "The self-employment tax rate is 15.3%: 12.4% for Social Security and 2.9% for Medicare. It applies to 92.35% of your net self-employment profit. For 2026, the Social Security part stops at the first $184,500 of combined wages and net earnings, while the 2.9% Medicare part has no limit." }
+        "name": "Is the 15.3% self-employment tax calculated on all of my 1099 income?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. It is calculated on your net profit (gross income minus business expenses) and then only on 92.35% of that net profit. The 12.4% Social Security portion also stops once combined wages and net earnings reach $184,500 for 2026." }
       },
       {
         "@type": "Question",
-        "name": "Do 1099 contractors pay both halves of Social Security and Medicare tax?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. An employee pays 7.65% and the employer pays 7.65%. A self-employed person pays the combined 15.3% through self-employment tax, then deducts half of that tax on their return." }
+        "name": "Can I avoid self-employment tax by calling myself an LLC or S corporation?",
+        "acceptedAnswer": { "@type": "Answer", "text": "A single-member LLC is generally taxed the same as a sole proprietor, so it does not change SE tax by itself. An S corporation can reduce SE tax on part of the profit by paying you a reasonable salary with the rest as distributions, but it adds payroll, filing, and administrative costs. Talk to a CPA before choosing that route." }
       },
       {
         "@type": "Question",
-        "name": "When are 2026 quarterly estimated tax payments due?",
-        "acceptedAnswer": { "@type": "Answer", "text": "For tax year 2026: April 15, 2026; June 15, 2026; September 15, 2026; and January 15, 2027. If a date falls on a weekend or holiday, the next business day applies." }
+        "name": "What if I have both a W-2 job and 1099 income?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Enter both. Your W-2 wages reduce the room left under the $184,500 Social Security wage base, and they also count toward the additional Medicare tax threshold. Your W-2 wages increase your income tax, but your employer already withheld income tax on them — this estimator does not subtract that withholding." }
       },
       {
         "@type": "Question",
-        "name": "At what income do you have to pay self-employment tax?",
-        "acceptedAnswer": { "@type": "Answer", "text": "You must file Schedule SE if your net earnings from self-employment are $400 or more (or church employee income is $108.28 or more). Net earnings are 92.35% of net self-employment profit." }
+        "name": "Does this calculator include the QBI deduction or credits?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. It assumes the standard deduction and no credits or QBI deduction. Many contractors qualify for the 20% qualified business income deduction, which would lower the income tax part. Use IRS forms or a tax professional for your actual return." }
+      },
+      {
+        "@type": "Question",
+        "name": "What happens if I do not pay quarterly estimates?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The IRS may charge an underpayment penalty (interest) on the amount you should have paid each quarter. You can avoid it by paying at least 90% of this year’s tax or 100% of last year’s tax (110% for higher earners) through withholding and estimated payments." }
       }
     ]
   }
@@ -173,7 +178,7 @@
               </div>
               <div>
                 <p class="result-label">Set aside per quarter (4 payments)</p>
-                <p class="result-value" id="quarterly">$6,436.32</p>
+                <p class="result-value" id="quarterlyOut">$6,436.32</p>
                 <p class="result-sub" id="monthlySub">About $2,145.44 per month</p>
               </div>
             </div>
@@ -481,7 +486,7 @@
 
     document.getElementById('totalTax').textContent = fmt2(total);
     document.getElementById('totalTaxSub').textContent = 'Effective rate on net profit: ' + effective.toFixed(1) + '%';
-    document.getElementById('quarterly').textContent = fmt2(quarterly);
+    document.getElementById('quarterlyOut').textContent = fmt2(quarterly);
     document.getElementById('monthlySub').textContent = 'About ' + fmt2(monthly) + ' per month';
     document.getElementById('seTaxOut').textContent = fmt2(seTax);
     document.getElementById('incomeTaxOut').textContent = fmt2(incomeTax);
