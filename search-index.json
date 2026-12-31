@@ -458,6 +458,47 @@
   "url": "/guides/registered-agent-cost-checklist.html"
  },
  {
+  "id": "schedule-c-deduction",
+  "type": "guide",
+  "type_label": "Guide",
+  "title": "Schedule C Tax Deduction Checklist for Freelancers & LLCs (Calculator)",
+  "summary": "Schedule C deductions for freelancers and single-member LLCs: 2026 and 2027 IRS limits, mileage rates (72.5¢ and 76¢ in 2026, 76.5¢ in 2027), simplified and actual home office, Section 179 ($2,640,000 for 2027), 50% business meals, health insurance, retirement, a 12-point records checklist and a deduction calculator.",
+  "category": "Legal & Tax Guides",
+  "category_slug": "guides",
+  "tags": [
+   "Schedule C",
+   "Tax Deductions",
+   "Freelancer Tax",
+   "LLC Tax",
+   "Home Office",
+   "Mileage",
+   "Section 179",
+   "Self-Employment Tax",
+   "1099",
+   "Calculator",
+   "Checklist"
+  ],
+  "keywords": [
+   "schedule c deductions",
+   "schedule c tax deduction checklist",
+   "freelancer tax deductions",
+   "single member llc schedule c",
+   "home office deduction 2027",
+   "simplified home office $5 per square foot",
+   "standard mileage rate 2027",
+   "76.5 cents per mile",
+   "section 179 2027 limit",
+   "de minimis safe harbor $2500",
+   "business meals 50%",
+   "self-employed health insurance deduction",
+   "SEP IRA solo 401k limit 2027",
+   "schedule c calculator",
+   "schedule c deduction calculator",
+   "schedule c expenses list"
+  ],
+  "url": "/guides/schedule-c-deduction-checklist-calculator.html"
+ },
+ {
   "id": "w9-form-checklist",
   "type": "guide",
   "type_label": "Guide",
