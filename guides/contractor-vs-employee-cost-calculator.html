@@ -295,7 +295,7 @@
               <tr>
                 <td data-label="Cost or rule"><strong>Paperwork you file</strong></td>
                 <td data-label="W-2 employee">Form 941 quarterly (or Form 944 annually), Form 940, Form W-2 by January 31, state payroll and new-hire reports</td>
-                <td data-label="1099 contractor">Form 1099-NEC by January 31 if you paid $600 or more, with a signed Form W-9 on file</td>
+                <td data-label="1099 contractor">Form 1099-NEC by January 31 if you paid $2,100 or more in 2027 ($2,000 for 2026 payments), with a signed Form W-9 on file</td>
               </tr>
               <tr>
                 <td data-label="Cost or rule"><strong>Health insurance</strong></td>
@@ -483,7 +483,7 @@
               </div>
               <div class="result-item">
                 <p class="result-label">Effective hourly cost</p>
-                <p class="result-number" id="ceHourly">$43.85</p>
+                <p class="result-number" id="ceHourlyOut">$43.85</p>
                 <p class="result-note" id="ceHourlyNote">W-2 total ÷ 2,080 hours (base pay $33.65/hr)</p>
               </div>
               <div class="result-item">
@@ -598,7 +598,7 @@
         <p><strong>Workers' compensation</strong> is a state-mandated insurance cost, priced by class code and claims history rather than by a uniform tax rate. It is covered under <a href="#state">state unemployment and workers' compensation</a> below.</p>
         <p><strong>The paperwork that goes with it:</strong></p>
         <ul>
-          <li><strong>Form 941</strong> quarterly — due April 30, July 31, October 31, and January 31. Employers whose annual employment tax liability is $1,000 or less may file <strong>Form 944</strong> annually instead.</li>
+          <li><strong>Form 941</strong> quarterly — due April 30, July 31, October 31, and January 31. Employers whose annual employment tax liability is $1,000 or less may file <strong>Form 944</strong> annually instead, but only after the IRS notifies them in writing that they qualify (or approves a request made during the first calendar quarter).</li>
           <li><strong>Federal tax deposits</strong> on the schedule that applies to you (monthly or quarterly for smaller employers, next-day or semiweekly for larger payrolls).</li>
           <li><strong>Form 940</strong> by January 31 for the prior calendar year.</li>
           <li><strong>Form W-2</strong> furnished to employees and filed with the SSA by January 31.</li>
@@ -613,7 +613,7 @@
               <tr><th scope="col">Benefit benchmark</th><th scope="col">Amount</th><th scope="col">Source</th></tr>
             </thead>
             <tbody>
-              <tr><td data-label="Benefit benchmark"><strong>Health insurance — single coverage</strong></td><td data-label="Amount">$9,804 premium; employer pays $8,132, worker pays $1,672 (83% / 18%)</td><td data-label="Source">KFF 2026 Employer Health Benefits Survey</td></tr>
+              <tr><td data-label="Benefit benchmark"><strong>Health insurance — single coverage</strong></td><td data-label="Amount">$9,804 premium; employer pays $8,132 (82.9%), worker pays $1,672 (17.1%)</td><td data-label="Source">KFF 2026 Employer Health Benefits Survey</td></tr>
               <tr><td data-label="Benefit benchmark"><strong>Health insurance — family coverage</strong></td><td data-label="Amount">$28,303 premium; employer pays $20,832, worker pays $7,471</td><td data-label="Source">KFF 2026 Employer Health Benefits Survey</td></tr>
               <tr><td data-label="Benefit benchmark"><strong>Paid leave</strong></td><td data-label="Amount">$3.56 per hour worked — 7.5% of total compensation</td><td data-label="Source">BLS ECEC, September 2026</td></tr>
               <tr><td data-label="Benefit benchmark"><strong>Retirement and savings</strong></td><td data-label="Amount">$1.59 per hour worked (3.4%); defined contribution $1.19</td><td data-label="Source">BLS ECEC, September 2026</td></tr>
@@ -624,7 +624,7 @@
           </table>
         </div>
         <p class="table-note">BLS ECEC news release for September 2026 (published December 16, 2026); KFF 2026 Employer Health Benefits Survey (published October 22, 2026); IRS Notice 2026-66. BLS notes that beginning with December 2026 data it will remove workers' compensation costs from ECEC.</p>
-        <p><strong>Health insurance.</strong> KFF's 2026 survey found an average annual premium of $9,804 for single coverage and $28,303 for family coverage. On average, covered workers contribute 18% of the single premium ($1,672) and 27% of the family premium ($7,471). The employer's average share — $8,132 single, $20,832 family — is what the calculator uses as its default.</p>
+        <p><strong>Health insurance.</strong> KFF's 2026 survey found an average annual premium of $9,804 for single coverage and $28,303 for family coverage. Covered workers contribute $1,672 of the single premium (17.1%; KFF reports the average rate as 18%) and $7,471 of the family premium (26.4%; 27% as KFF reports it). The employer's average share — $8,132 single (82.9%), $20,832 family (73.6%) — is what the calculator uses as its default.</p>
         <p><strong>401(k) match.</strong> The calculator takes a match as a percentage of pay (default 3%, or $2,100 on $70,000). Employer matching contributions are not subject to Social Security or Medicare tax. For 2027 the elective deferral limit is $25,500 with an $8,500 catch-up at age 50 or older, and total annual additions to a defined-contribution plan are capped at $75,000.</p>
         <p><strong>Paid leave.</strong> Private-industry paid leave cost $3.56 per hour worked — 7.5% of total compensation — covering vacation, holiday, sick, and personal leave. The calculator prices PTO days at annual pay ÷ 260 workdays: 15 days is $4,038.46 on a $70,000 salary. Because leave is already inside the salary, set the PTO field to 0 if you want to exclude it from the total.</p>
 
@@ -683,7 +683,7 @@
         <p><strong>IRS: common-law rules.</strong> The IRS looks at behavioral control (instructions, training), financial control (unreimbursed expenses, who provides tools, how the worker is paid), and the type of relationship (written contracts, benefits, permanence, whether the work is a key activity). If you are unsure, either side can ask the IRS for a determination on Form SS-8. If an employee was misclassified, the employer is liable for the employment taxes; the relief provision applies only if you had a reasonable basis, filed all required information returns consistently, and did not treat similar workers as employees.</p>
         <p><strong>DOL: FLSA economic reality test.</strong> A U.S. Department of Labor final rule published November 23, 2026 (91 FR 75646) rescinds the 2024 rule and takes effect January 22, 2027. It asks whether the worker is in business for themself, with two core factors — the nature and degree of control over the work, and the worker's opportunity for profit or loss — and three other factors: the skill required, the permanence of the relationship, and whether the work is part of an integrated unit of production. Calling someone a contractor, or having them sign a contractor agreement, does not make them one under the FLSA.</p>
         <p><strong>What is at stake.</strong> A misclassified employee can mean unpaid minimum wage and overtime, liquidated damages, back employment taxes for the employer's and the employee's share, penalties and interest, and state unemployment and workers' compensation liability. State tests can be stricter — some states apply an "ABC" test. If the work is ongoing, you set the hours, and you control how it is done, treat the worker as an employee.</p>
-        <p>For the worker's tax picture, see the <a href="/guides/1099-vs-w2-tax-guide.html">1099 vs. W-2 tax guide</a>. If the worker is genuinely a contractor, collect a <a href="/guides/w9-form-checklist-1099-contractors-2026-2027.html">Form W-9</a> and file Form 1099-NEC by January 31.</p>
+        <p>For the worker's tax picture, see the <a href="/guides/1099-vs-w2-tax-guide.html">1099 vs. W-2 tax guide</a>. If the worker is genuinely a contractor, collect a <a href="/guides/w9-form-checklist-1099-contractors-2026-2027.html">Form W-9</a> and file Form 1099-NEC by January 31 once you have paid the worker $2,100 or more for 2027 services ($2,000 for 2026 payments).</p>
 
         <h2 id="decide">W-2 employee or 1099 contractor? A quick checklist</h2>
         <ul>
@@ -702,7 +702,7 @@
           <li><strong>Have the new hire complete Form I-9</strong> (by the first day of work) <strong>and Form W-4</strong> (before the first paycheck), and send your state new-hire report.</li>
           <li><strong>Choose payroll software or a provider.</strong> Our <a href="/guides/best-payroll-software-small-business-1099-2027.html">payroll software comparison</a> lists six services at official 2027 prices: Patriot Full Service $37 plus $5 per worker, Square $35 plus $6, Wave $40 plus $6, Gusto Simple $49 plus $6, OnPay $49 plus $6, and QuickBooks Workforce $50 plus $7 (checked December 30, 2026).</li>
           <li><strong>Run payroll on a regular schedule.</strong> Withhold the employee's income tax and 7.65% FICA, and add the employer's 6.2% Social Security, 1.45% Medicare, FUTA, SUTA, and workers' comp.</li>
-          <li><strong>Deposit federal taxes</strong> on the schedule that applies to you and file <strong>Form 941</strong> each quarter (or Form 944 annually if your annual liability is $1,000 or less).</li>
+          <li><strong>Deposit federal taxes</strong> on the schedule that applies to you and file <strong>Form 941</strong> each quarter (or Form 944 annually if your annual liability is $1,000 or less and the IRS has notified you in writing that you qualify).</li>
           <li><strong>File Form 940</strong> by January 31 and furnish and file <strong>Form W-2</strong> by January 31.</li>
           <li><strong>Budget the full burden from day one</strong> — not just salary. Our <a href="/guides/first-employee-hiring-checklist.html">first employee hiring checklist</a> covers the hiring steps in order.</li>
         </ol>
@@ -777,10 +777,10 @@
             <li><a href="https://www.irs.gov/taxtopics/tc759" rel="noopener">IRS — Topic no. 759, Federal unemployment tax</a> — FUTA basics and the state credit</li>
             <li><a href="https://www.irs.gov/instructions/i941" rel="noopener">IRS — Instructions for Form 941, Employer's Quarterly Federal Tax Return</a> — deposit rules and quarterly filing</li>
             <li><a href="https://www.irs.gov/forms-pubs/about-form-941" rel="noopener">IRS — About Form 941</a></li>
-            <li><a href="https://www.irs.gov/forms-pubs/about-form-944" rel="noopener">IRS — About Form 944, Employer's Annual Federal Tax Return</a> — annual filing for employers whose liability is $1,000 or less</li>
-            <li><a href="https://www.irs.gov/forms-pubs/about-form-w-2" rel="noopener">IRS — About Form W-2, Wage and Tax Statement</a> — furnished to employees and filed with the SSA by January 31</li>
-            <li><a href="https://www.irs.gov/forms-pubs/about-form-1099-nec" rel="noopener">IRS — About Form 1099-NEC, Nonemployee Compensation</a> — $600 threshold and January 31 filing</li>
-            <li><a href="https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes" rel="noopener">IRS — Self-employment tax (Social Security and Medicare taxes)</a> — 15.3% on 92.35% of net earnings for 1099 workers</li>
+            <li><a href="https://www.irs.gov/forms-pubs/about-form-944" rel="noopener">IRS — About Form 944, Employer's Annual Federal Tax Return</a> — annual filing for employers whose liability is $1,000 or less, only after written notice from the IRS</li>
+            <li><a href="https://www.irs.gov/forms-pubs/about-form-w-2" rel="noopener">IRS — About Form W-2, Wage and Tax Statement</a> — furnished to employees and filed with the SSA by January 31 (February 1, 2027 for 2026 forms, because January 31 falls on a Sunday)</li>
+            <li><a href="https://www.irs.gov/forms-pubs/about-form-1099-nec" rel="noopener">IRS — About Form 1099-NEC, Nonemployee Compensation</a> — $2,100 threshold for 2027 payments ($2,000 for 2026 payments) and January 31 filing</li>
+            <li><a href="https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes" rel="noopener">IRS — Self-employment tax (Social Security and Medicare taxes)</a> — 15.3% on 92.35% of net earnings for 1099 workers (12.4% Social Security up to the 2027 $192,300 wage base and 2.9% Medicare with no cap)</li>
             <li><a href="https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes" rel="noopener">IRS — Estimated taxes</a> — quarterly payments for self-employed workers on Form 1040-ES</li>
             <li><a href="https://www.irs.gov/pub/irs-drop/n-26-66.pdf" rel="noopener">IRS — Notice 2026-66 (PDF), 2027 amounts relating to retirement plans and IRAs</a> — 2027 elective deferral $25,500; catch-up $8,500; section 415(c) limit $75,000; compensation limit $375,000</li>
             <li><a href="https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500" rel="noopener">IRS — IR-2026-136: 401(k) limit increases to $25,500 for 2027, IRA limit remains $7,500</a></li>
@@ -797,7 +797,7 @@
             <li><a href="https://esd.wa.gov/employer-requirements/unemployment-taxes/how-we-determine-tax-rates" rel="noopener">Washington Employment Security Department — How we determine tax rates</a> — new employers pay 115% of their industry's average rate, minimum 1%</li>
             <li><a href="https://www.lni.wa.gov/insurance/rates-risk-classes/rates-for-workers-compensation/" rel="noopener">Washington L&amp;I — Rates for Workers' Compensation (adopted 2027 rates)</a> — 2027 base rates by risk classification, state fund</li>
             <li><a href="https://www.lni.wa.gov/insurance/_docs/2027RatesBusTypeClassCode.pdf" rel="noopener">Washington L&amp;I — Adopted 2027 base rates by risk classification (PDF)</a> — all classifications $0.8274/hr; clerical office 4904 $0.2309/hr; building construction and trades $2.5755/hr</li>
-            <li><a href="https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf" rel="noopener">U.S. Department of Labor, Office of Unemployment Insurance — Significant Provisions of State Unemployment Insurance Laws Effective July 2026 (PDF)</a> — state-by-state taxable wage bases, new-employer rates, and rate ranges</li>
+            <li><a href="https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/July2026.pdf" rel="noopener">U.S. Department of Labor, Office of Unemployment Insurance — Significant Provisions of State Unemployment Insurance Laws Effective July 2026 (PDF)</a> — taxable wage bases, new-employer rates, and rate ranges for all 50 states and the District of Columbia</li>
           </ol>
         </div>
 
@@ -878,7 +878,11 @@
   };
   function el(id) { return document.getElementById(id); }
   var USD2 = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 });
-  function money(n) { return USD2.format((!isFinite(n) || Math.abs(n) < 0.005) ? 0 : n); }
+  function money(n) {
+    if (!isFinite(n) || Math.abs(n) < 0.005) return USD2.format(0);
+    if (Math.abs(n) >= 1e9) return (n < 0 ? '-$' : '$') + Math.abs(n).toExponential(2).replace('e+', 'e');
+    return USD2.format(n);
+  }
   function num(id) {
     var node = el(id);
     if (!node) return 0;
@@ -901,7 +905,9 @@
 
     var hourly = num('ceHourly'), hours = num('ceHours'), weeks = num('ceWeeks');
     var pay = (mode === 'hourly') ? hourly * hours * weeks : num('ceSalary');
-    if (!isFinite(pay) || pay < 0) pay = 0;
+    var payCapped = false;
+    if (!isFinite(pay) || pay > 1e15) { pay = 1e15; payCapped = true; }
+    if (pay < 0) pay = 0;
 
     var sutaRateRaw = num('ceSutaRate');
     var sutaRate = Math.min(sutaRateRaw, 100) / 100;
@@ -945,6 +951,7 @@
     if (wcRateRaw > 25) warnings.push("Workers' compensation above 25% of payroll is unusual. Check your class code and rate.");
     if (sutaBase > 0 && sutaBase < RATES.futaBase) warnings.push('A state taxable wage base below $7,000 can reduce your FUTA credit. The FUTA line assumes the full 5.4% credit.');
     if (mode === 'hourly' && (weeks > 52 || hours > 168)) warnings.push('Check the schedule: hours per week over 168 or more than 52 weeks a year is unusual.');
+    if (payCapped) warnings.push("Pay above $1 quadrillion is outside this calculator's range. The estimate is capped at $1 quadrillion, and amounts of $1 billion or more are shown in scientific notation.");
     if (pay <= 0) warnings.push('Enter annual pay (or an hourly wage, hours, and weeks) to calculate the comparison. Taxes and paid leave are $0; fixed benefits and software still show.');
 
     el('ceHeroW2').textContent = money(w2);
@@ -962,7 +969,7 @@
     el('ceBenefits').textContent = money(benefits);
     el('ceBenefitsNote').textContent = 'Health ' + money(health) + ' + 401(k) ' + money(match) + ' + PTO ' + money(pto);
     el('ceMultiplier').textContent = multiplier === null ? '—' : multiplier.toFixed(2) + '×';
-    el('ceHourly').textContent = money(effHourly);
+    el('ceHourlyOut').textContent = money(effHourly);
     el('ceHourlyNote').textContent = 'W-2 total ÷ 2,080 hours (base pay ' + money(pay / 2080) + '/hr)';
     el('ceSoftwareOut').textContent = money(software);
     el('ceSoftwareNote').textContent = money(softwareM) + ' per month × 12';
