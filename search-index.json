@@ -499,6 +499,46 @@
   "url": "/guides/schedule-c-deduction-checklist-calculator.html"
  },
  {
+  "id": "contractor-vs-employee-cost",
+  "type": "guide",
+  "type_label": "Guide",
+  "title": "Contractor vs Employee Cost Calculator: Total Payroll Burden (2027)",
+  "summary": "What a W-2 employee costs an employer in 2027 versus a 1099 contractor: employer Social Security 6.2% up to $192,300, Medicare 1.45%, FUTA 0.6% on the first $7,000, state unemployment, workers' compensation, health insurance, 401(k) match, paid leave, and payroll software — with an interactive calculator and a worked example ($70,000 salary costs $91,216.46, 1.30×).",
+  "category": "Legal & Tax Guides",
+  "category_slug": "guides",
+  "tags": [
+   "Payroll",
+   "Payroll Tax",
+   "Employer Cost",
+   "W-2",
+   "1099",
+   "FICA",
+   "FUTA",
+   "SUTA",
+   "Workers Compensation",
+   "Health Insurance",
+   "401k",
+   "Calculator"
+  ],
+  "keywords": [
+   "contractor vs employee cost calculator",
+   "cost of an employee 2027",
+   "payroll burden calculator",
+   "employer payroll taxes 2027",
+   "employer social security 6.2% $192,300",
+   "futa 0.6% first $7,000",
+   "suta rate by state 2027",
+   "workers compensation cost percentage",
+   "true cost of hiring an employee",
+   "1099 vs w2 employer cost",
+   "employer fica calculator",
+   "salary burden multiplier",
+   "state unemployment tax calculator",
+   "employer 401k match cost"
+  ],
+  "url": "/guides/contractor-vs-employee-cost-calculator.html"
+ },
+ {
   "id": "w9-form-checklist",
   "type": "guide",
   "type_label": "Guide",
