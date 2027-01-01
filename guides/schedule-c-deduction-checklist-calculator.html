@@ -22,7 +22,7 @@
   <meta name="twitter:image" content="https://usformsdesk.com/assets/og-schedule-c-deduction.png">
   <meta name="theme-color" content="#0b2545">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="stylesheet" href="/styles.css?v=20261231d">
+  <link rel="stylesheet" href="/styles.css?v=20270102a">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XS7MWDTMPP"></script>
 <script>
@@ -619,7 +619,35 @@
 
         <!-- Reserved affiliate slot (hidden until approval): directly below the calculator results. -->
         <div class="aff-slot-wrap" data-aff-category="tax_software" hidden></div>
+
+        <!-- Affiliate CTA slot (tax software network): hidden while affiliate-config.js is enabled:false. Turn the config on and paste the approved https:// tracking URL to reveal the button and its adjacent FTC disclosure. -->
+        <aside class="aff-cta no-print" data-affiliate-slot="awin-placeholder" data-aff-category="tax_software" data-guide-slug="schedule-c-deduction-checklist-calculator" hidden aria-label="Partner offer">
+          <p class="aff-cta-eyebrow" data-aff-label>Partner offer</p>
+          <p class="aff-cta-title">Tax software for Schedule C filers — compare total 2027 prices</p>
+          <p class="aff-cta-copy">Software that imports Schedule C income and expenses and files the self-employment forms for you. Our 2027 pricing comparison shows what six services charge for a Schedule C return.</p>
+          <a class="btn btn-primary btn-sm aff-cta-btn" data-aff-link hidden>Visit partner →</a>
+          <p class="aff-cta-disclosure" data-aff-disclosure>Affiliate disclosure: We may earn a commission if you sign up through partner links at no extra cost to you.</p>
+        </aside>
+
         <p>Filing soon? Our <a href="/guides/best-tax-software-1099-freelancers-2027.html">tax software pricing comparison for 1099 freelancers</a> shows what six services charge for a return with Schedule C — from $0 with Cash App Taxes and FreeTaxUSA to TurboTax and H&amp;R Block. To see how self-employment tax and federal income tax break down on 1099 profit, run the <a href="/calculators/contractor-tax-calc.html">1099 contractor tax calculator</a>, and for the employee-versus-contractor comparison read our <a href="/guides/1099-vs-w2-tax-guide.html">1099 vs. W-2 tax guide</a>. The January–April filing calendar is in the <a href="/guides/2026-year-end-tax-checklist-january-2027-deadlines.html">2026 year-end tax checklist</a>.</p>
+
+        <!-- $14 Compliance Kit — Early Access waitlist (price-reveal CTA; interest-only, no email or payment backend yet). -->
+        <section class="kit-cta no-print" data-kit-cta data-guide-slug="schedule-c-deduction-checklist-calculator" data-cta-location="after_calculator" aria-label="2027 Compliance Kit — Early Access waitlist">
+          <p class="kit-cta-eyebrow">2027 Compliance Kit · Early Access</p>
+          <p class="kit-cta-title">The 2027 Compliance Kit — Schedule C deduction trackers, <span class="kit-cta-price">$14</span> at launch</p>
+          <p class="kit-cta-copy">Printable Schedule C deduction worksheets, a mileage and home-office log, and a 12-record audit file checklist for the 2026 return and 2027. <strong>Not yet released — join the waitlist to get notified before launch.</strong></p>
+          <button type="button" class="btn btn-primary kit-cta-btn" data-kit-open aria-expanded="false" aria-controls="kit-cta-panel">Join the waitlist — $14</button>
+          <p class="kit-cta-fine">Unofficial informational templates only — not legal, tax, or accounting advice.</p>
+          <div class="kit-cta-panel" id="kit-cta-panel" data-kit-panel hidden>
+            <p class="kit-cta-panel-title">Confirm your interest — no payment today</p>
+            <p class="kit-cta-panel-copy">Click below to add your name to the early-access list. We log your interest anonymously through our analytics; no email or payment is collected today, and an email signup will open before launch.</p>
+            <div class="kit-cta-panel-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-kit-confirm>Notify me at launch</button>
+              <button type="button" class="btn btn-secondary btn-sm" data-kit-cancel>Cancel</button>
+            </div>
+            <p class="kit-cta-msg" data-kit-msg role="status" aria-live="polite" hidden>Thanks! We recorded your interest (no email or payment required today).</p>
+          </div>
+        </section>
 
         <h3 id="example">Worked example: $31,245 of Schedule C deductions</h3>
         <p>The chart below uses the calculator's default inputs for a single-member LLC with $120,000 of gross business income in 2026: $20,000 of other business expenses, a 200-square-foot simplified home office, 10,000 business miles split evenly across the two 2026 mileage rates, a $1,200 phone and internet bill at 60% business use, $1,200 of business meals, and $1,500 of de minimis equipment. The result is $31,245 of Schedule C deductions, $88,755 of net profit, and an estimated $10,372.17–$12,123.05 of federal tax saved — plus $6,000 of self-employed health insurance on Schedule 1.</p>
@@ -1327,6 +1355,7 @@
 </script>
 <script src="/assets/affiliate-config.js"></script>
 <script src="/assets/affiliate-widget.js"></script>
+<script src="/assets/monetize-kit.js?v=20270102a" defer></script>
 <button type="button" class="back-to-top" aria-label="Back to top" title="Back to top"><span aria-hidden="true">↑</span></button>
 <script src="/assets/back-to-top.js" defer></script>
 <script src="/search.js?v=20261231d" defer></script>

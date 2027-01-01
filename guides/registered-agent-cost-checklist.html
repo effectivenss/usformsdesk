@@ -22,7 +22,7 @@
   <meta name="twitter:image" content="https://usformsdesk.com/assets/og-registered-agent-cost.png">
   <meta name="theme-color" content="#0b2545">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="stylesheet" href="/styles.css?v=20261231d">
+  <link rel="stylesheet" href="/styles.css?v=20270102a">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XS7MWDTMPP"></script>
 <script>
@@ -423,7 +423,34 @@
         <!-- Reserved affiliate slot (hidden until approval): directly below the calculator results. -->
         <div class="aff-slot-wrap" data-aff-category="llc" hidden></div>
 
+        <!-- Affiliate CTA slot (Awin): hidden while affiliate-config.js is enabled:false. Turn the config on and paste the approved https:// tracking URL to reveal the button and its adjacent FTC disclosure. -->
+        <aside class="aff-cta no-print" data-affiliate-slot="northwest-ra" data-guide-slug="registered-agent-cost-checklist" hidden aria-label="Partner offer">
+          <p class="aff-cta-eyebrow" data-aff-label>Partner offer · Awin</p>
+          <p class="aff-cta-title">Northwest Registered Agent — $125 a year flat</p>
+          <p class="aff-cta-copy">Flat $125-per-year registered agent service in all 50 states — the $125 figure used as the paid benchmark in the calculator above. Official price checked December 31, 2026.</p>
+          <a class="btn btn-primary btn-sm aff-cta-btn" data-aff-link hidden>Visit Northwest Registered Agent →</a>
+          <p class="aff-cta-disclosure" data-aff-disclosure>Affiliate disclosure: We may earn a commission if you sign up through partner links at no extra cost to you.</p>
+        </aside>
+
         <p>Costing out the rest of the formation? The <a href="/guides/llc-formation-checklist-5-states.html">LLC formation checklist and state filing fees for CA, TX, FL, NY, and IL</a> walks through the filing order. For state fees, read the <a href="/guides/llc-cost-california-texas-florida-2027.html">2027 LLC cost comparison for California vs Texas vs Florida</a>, <a href="/guides/llc-cost-wyoming-vs-delaware-2027.html">Wyoming vs Delaware</a>, or <a href="/guides/llc-cost-new-york-illinois-washington-2027.html">New York vs Illinois vs Washington</a> — where New York does not even require a registered agent, and its county publication costs are broken out.</p>
+
+        <!-- $14 Compliance Kit — Early Access waitlist (price-reveal CTA; interest-only, no email or payment backend yet). -->
+        <section class="kit-cta no-print" data-kit-cta data-guide-slug="registered-agent-cost-checklist" data-cta-location="after_calculator" aria-label="2027 Compliance Kit — Early Access waitlist">
+          <p class="kit-cta-eyebrow">2027 Compliance Kit · Early Access</p>
+          <p class="kit-cta-title">The 2027 Compliance Kit — registered-agent &amp; annual-report reminders, <span class="kit-cta-price">$14</span> at launch</p>
+          <p class="kit-cta-copy">Per-state registered-agent renewal and annual-report deadline sheets, plus a change-of-agent checklist for all 50 states. <strong>Not yet released — join the waitlist to get notified before launch.</strong></p>
+          <button type="button" class="btn btn-primary kit-cta-btn" data-kit-open aria-expanded="false" aria-controls="kit-cta-panel">Join the waitlist — $14</button>
+          <p class="kit-cta-fine">Unofficial informational templates only — not legal, tax, or accounting advice.</p>
+          <div class="kit-cta-panel" id="kit-cta-panel" data-kit-panel hidden>
+            <p class="kit-cta-panel-title">Confirm your interest — no payment today</p>
+            <p class="kit-cta-panel-copy">Click below to add your name to the early-access list. We log your interest anonymously through our analytics; no email or payment is collected today, and an email signup will open before launch.</p>
+            <div class="kit-cta-panel-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-kit-confirm>Notify me at launch</button>
+              <button type="button" class="btn btn-secondary btn-sm" data-kit-cancel>Cancel</button>
+            </div>
+            <p class="kit-cta-msg" data-kit-msg role="status" aria-live="polite" hidden>Thanks! We recorded your interest (no email or payment required today).</p>
+          </div>
+        </section>
 
         <h2 id="diy-vs-paid">DIY vs paid registered agent: cost, privacy, and risk</h2>
         <p>A registered agent is the person or company that accepts legal papers and official state mail for the LLC. Every state requires one, and in most states you can be it yourself. The difference between DIY and a paid service is not just the fee — it is whose address is public and who is on the hook for being there when a sheriff or process server arrives.</p>
@@ -1057,6 +1084,7 @@
 </script>
 <script src="/assets/affiliate-config.js"></script>
 <script src="/assets/affiliate-widget.js"></script>
+<script src="/assets/monetize-kit.js?v=20270102a" defer></script>
 <button type="button" class="back-to-top" aria-label="Back to top" title="Back to top"><span aria-hidden="true">↑</span></button>
 <script src="/assets/back-to-top.js" defer></script>
 <script src="/search.js?v=20261231d" defer></script>

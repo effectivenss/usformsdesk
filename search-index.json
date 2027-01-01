@@ -626,7 +626,10 @@
    "tax calculator",
    "business calculator",
    "1099 calculator",
-   "self-employment tax calculator"
+   "self-employment tax calculator",
+   "llc cost calculator",
+   "schedule c deduction calculator",
+   "registered agent cost calculator"
   ],
   "url": "/calculators/"
  },
