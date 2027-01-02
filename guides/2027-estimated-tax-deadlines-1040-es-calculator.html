@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2027 Estimated Tax Deadlines &amp; Form 1040-ES Calculator | US Forms Desk</title>
+  <meta name="description" content="2027 quarterly estimated tax due dates (Apr 15, Jun 15, Sep 15, 2027; Jan 18, 2028), 2027 brackets, the 90%/100%/110% safe harbor, and a free 1040-ES calculator.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://usformsdesk.com/guides/2027-estimated-tax-deadlines-1040-es-calculator.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="US Forms Desk">
+  <meta property="og:title" content="2027 Quarterly Estimated Tax Deadlines &amp; Form 1040-ES Calculator">
+  <meta property="og:description" content="2027 estimated tax due dates: April 15, June 15, September 15, 2027 and January 18, 2028. 2027 brackets, standard deduction, 90%/100%/110% safe harbor, and a free 1040-ES calculator.">
+  <meta property="og:url" content="https://usformsdesk.com/guides/2027-estimated-tax-deadlines-1040-es-calculator.html">
+  <meta property="og:image" content="https://usformsdesk.com/assets/og-1040-es-estimated-tax-2027.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2027 Quarterly Estimated Tax Deadlines &amp; Form 1040-ES Calculator">
+  <meta name="twitter:description" content="2027 Form 1040-ES due dates (Apr 15, Jun 15, Sep 15, 2027; Jan 18, 2028), 2027 brackets and standard deduction, the 90%/100%/110% safe harbor, and a calculator.">
+  <meta name="twitter:image" content="https://usformsdesk.com/assets/og-1040-es-estimated-tax-2027.png">
+  <meta name="theme-color" content="#0b2545">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css?v=20270102a">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XS7MWDTMPP"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XS7MWDTMPP');
+</script>
+  <style>
+    .es-group { font-family: var(--serif); font-size: 1.02rem; color: var(--navy); margin: 22px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border); letter-spacing: -0.005em; }
+    .es-group:first-of-type { margin-top: 4px; }
+    .es-check { display: flex; align-items: flex-start; gap: 11px; margin: 0 0 8px; padding: 10px 13px; background: #fff; border: 1px solid var(--border); border-radius: 9px; cursor: pointer; }
+    .es-check:hover { border-color: #9fb2cc; }
+    .es-check input { flex: none; width: 19px; height: 19px; margin: 2px 0 0; accent-color: var(--royal); cursor: pointer; }
+    .es-check .es-check-title { display: block; font-weight: 700; color: var(--navy); font-size: .95rem; line-height: 1.4; }
+    .es-check .es-check-sub { display: block; margin-top: 2px; font-size: .82rem; color: var(--muted); line-height: 1.45; }
+    .result-grid.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    #esBreakdownTable td, #esScheduleTable td { font-variant-numeric: tabular-nums; }
+    #esBreakdownTable tr.es-total-row td, #esScheduleTable tr.es-total-row td { background: #eef4ff; font-weight: 800; }
+    #esBreakdownTable td:last-child, #esBreakdownTable th:last-child { text-align: left; white-space: normal; font-variant-numeric: normal; }
+    @media (max-width: 980px) { .result-grid.four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 720px) {
+      .result-grid.four { grid-template-columns: 1fr; }
+      .es-check { padding: 10px 11px; }
+    }
+    @media (min-width: 721px) {
+      .article-body table.data-table { font-size: .82rem; }
+      .article-body .data-table th, .article-body .data-table td { padding: 9px 10px; }
+      .article-body .data-table thead th { white-space: normal; font-size: .66rem; letter-spacing: .05em; line-height: 1.25; }
+      #deadlinesTable td:nth-child(-n+3), #deadlinesTable th:nth-child(-n+3) { white-space: nowrap; }
+      #deadlinesTable td:nth-child(4) { min-width: 150px; }
+      #esBreakdownTable td:nth-child(2), #workedExampleTable td:nth-child(2) { white-space: nowrap; text-align: right; }
+      #esBreakdownTable th:nth-child(2), #workedExampleTable th:nth-child(2) { text-align: right; }
+      #esScheduleTable td:nth-child(-n+4), #esScheduleTable th:nth-child(-n+4) { white-space: nowrap; }
+      #esScheduleTable td:nth-child(n+3), #esScheduleTable th:nth-child(n+3),
+      #ladderTable td:nth-child(n+2), #ladderTable th:nth-child(n+2),
+      #safeHarborScenariosTable td:nth-child(n+3), #safeHarborScenariosTable th:nth-child(n+3) { white-space: nowrap; text-align: right; }
+      #esScheduleTable td:nth-child(2), #esScheduleTable th:nth-child(2) { white-space: nowrap; }
+      #ladderTable td:first-child { white-space: nowrap; }
+      #ladderTable th:first-child { white-space: normal; }
+      #ladderTable { font-size: .72rem; }
+      #ladderTable td, #ladderTable th { padding: 7px 6px; }
+      #esScheduleTable td, #esScheduleTable th { padding: 8px 8px; }
+      #payMethodsTable td:nth-child(2), #payMethodsTable th:nth-child(2) { white-space: nowrap; }
+      #bracketsTable td:first-child, #bracketsTable th:first-child { white-space: nowrap; }
+      #januaryCompareTable td:nth-child(3), #januaryCompareTable th:nth-child(3) { white-space: nowrap; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "2027 Quarterly Estimated Tax Deadlines & Form 1040-ES Calculator",
+  "description": "2027 quarterly estimated tax due dates, 2027 tax brackets and standard deduction, the 90%/100%/110% safe harbor, self-employment tax up to the $192,300 wage base, and a free Form 1040-ES calculator.",
+  "datePublished": "2027-01-02",
+  "dateModified": "2027-01-02",
+  "inLanguage": "en-US",
+  "mainEntityOfPage": "https://usformsdesk.com/guides/2027-estimated-tax-deadlines-1040-es-calculator.html",
+  "image": "https://usformsdesk.com/assets/og-1040-es-estimated-tax-2027.png",
+  "author": {
+    "@type": "Organization",
+    "name": "US Forms Desk Editorial"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "US Forms Desk",
+    "url": "https://usformsdesk.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2027 Form 1040-ES Estimated Tax & Safe Harbor Calculator",
+  "url": "https://usformsdesk.com/guides/2027-estimated-tax-deadlines-1040-es-calculator.html#calculator",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any (web browser)",
+  "inLanguage": "en-US",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "Estimates 2027 federal estimated tax and the required quarterly Form 1040-ES payment: 2027 tax brackets and standard deduction from Rev. Proc. 2026-35, 20% QBI deduction, self-employment tax (15.3% on 92.35% of profit, 12.4% Social Security up to the $192,300 wage base minus W-2 wages, 2.9% Medicare), 0.9% Additional Medicare Tax, and the 90%/100%/110% safe harbor of IRC section 6654(d). Outputs Q1-Q4 payment amounts for the April 15, June 15, and September 15, 2027 and January 18, 2028 due dates."
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "When are the 2027 estimated tax payments due?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For calendar-year filers, the four 2027 Form 1040-ES installments are due Thursday, April 15, 2027; Tuesday, June 15, 2027; Wednesday, September 15, 2027; and Tuesday, January 18, 2028. The fourth date moves from January 15 because January 15, 2028 is a Saturday and Monday, January 17 is Martin Luther King Jr. Day (IRC §7503). The January 18, 2028 installment can be skipped if you file your 2027 return and pay the balance in full by January 31, 2028 (IRC §6654(h))."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much do I need to pay each quarter in 2027?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The required annual payment is the smaller of 90% of the tax shown on your 2027 return and 100% of the tax on your 2026 return (110% if your 2026 adjusted gross income was over $150,000, or over $75,000 if married filing separately). Subtract your 2027 withholding and divide the rest by four. For example, $80,000 of Schedule C profit for a single filer with $12,000 of 2026 tax gives a $16,591.47 estimate, a $12,000.00 safe-harbor payment, and $3,000.00 per quarter. If your 2027 tax after withholding is under $1,000, no payments are required (IRC §6654(e)(1))."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the 110% safe harbor rule for 2027?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If your 2026 adjusted gross income was more than $150,000 — $75,000 if you will file as married filing separately for 2027 — the prior-year safe harbor is 110% of your 2026 tax instead of 100%. The $150,000 and $75,000 thresholds are set by statute and are not adjusted for inflation. With $12,000 of 2026 tax and 2026 AGI over $150,000, the prior-year test becomes $13,200.00, so the required annual payment is the smaller of $13,200.00 and 90% of your 2027 tax. Farmers and fishermen are exempt from the 110% rule."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the 2027 Form 1040-ES available yet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. As of January 2, 2027, the IRS's current revision is the 2026 Form 1040-ES, dated February 12, 2026, and the 2027 package has not been posted on IRS.gov. The 2027 numbers you need are already official: tax brackets, the standard deduction, and QBI thresholds in Rev. Proc. 2026-35, and the $192,300 Social Security wage base from the SSA. The IRS already lists the four 2027 Form 1040-ES quarters as due April 15, June 15, and September 15, 2027, and January 18, 2028. Use the calculator on this page until the 2027 form is posted, and check IRS.gov/Form1040ES before mailing a voucher."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the 2027 tax brackets and standard deduction?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For 2027 the standard deduction is $16,600 for single and married filing separately, $33,200 for married filing jointly, and $24,925 for head of household. The single brackets are 10% up to $12,800, 12% to $52,025, 22% to $109,125, 24% to $208,325, 32% to $264,550, 35% to $661,375, and 37% above. For married filing jointly the 10% bracket ends at $25,600 and the 37% bracket starts above $793,650. All amounts come from Rev. Proc. 2026-35."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is self-employment tax calculated for 2027?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Multiply your net profit (Schedule C line 31) by 92.35%. If that is $400 or more, the Social Security part is 12.4% of the smaller of that amount or $192,300 minus any W-2 Social Security wages you had, and the Medicare part is 2.9% of the full 92.35% amount with no cap. Half of the total is deductible when you figure adjusted gross income. On $80,000 of profit, the net earnings are $73,880.00 and the self-employment tax is $11,303.64: $9,161.12 Social Security plus $2,142.52 Medicare."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the Additional Medicare Tax threshold for 2027?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The 0.9% Additional Medicare Tax applies to W-2 Medicare wages plus self-employment earnings above $200,000 for single and head of household filers, $250,000 for married filing jointly, and $125,000 for married filing separately. Employers withhold the 0.9% on wages above $200,000 regardless of filing status, and the tax is reconciled on Form 8959. On $300,000 of Schedule C profit with no wages, net earnings of $277,050.00 trigger $693.45 of Additional Medicare Tax."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if I miss a quarterly estimated tax deadline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The IRS charges an underpayment penalty under IRC §6654 for each installment that is late or too small, figured from its due date until the date you pay or April 15 of the following year. The rate is the federal short-term rate plus 3 percentage points, compounded daily and set each quarter; for the first quarter of 2027 it is 8% a year (Rev. Rul. 2026-25). The penalty applies even if you are due a refund, and it can be waived after a disaster or unusual circumstance or for taxpayers who retired at 62 or older or became disabled with reasonable cause."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I skip the January 18, 2028 payment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, if you file your 2027 Form 1040 or 1040-SR and pay the entire balance due by Monday, January 31, 2028. IRC §6654(h) waives the penalty on the fourth installment in that case. The exception does not apply to the April 15, June 15, or September 15, 2027 payments. The same rule let you skip the January 15, 2027 payment for 2026 by filing and paying by February 1, 2027."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I pay 2027 estimated taxes online?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use your IRS Online Account or IRS Direct Pay, both free. In Direct Pay, choose Form 1040-ES and tax year 2027; you can schedule a payment up to 365 days ahead, make up to five payments in 24 hours, and cancel or change a payment up to two business days before the payment date. EFTPS no longer accepts payments from individuals — that ended November 12, 2026 — and remains for businesses. You can also mail the Form 1040-ES voucher with a check or money order, or pay by debit or credit card through an IRS payment processor for a fee."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I still need to pay estimated tax if I have a W-2 job with withholding?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only if your withholding and refundable credits will not cover the required annual payment and you expect to owe $1,000 or more. If your salary withholding is close but not enough, you can ask your employer to withhold an extra amount on Form W-4 instead of making quarterly payments. Withholding counts as paid evenly across all four due dates (IRC §6654(g)), so increasing W-4 withholding late in the year can cure an earlier shortfall."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my income is uneven during 2027?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use the annualized income installment method and file Form 2210 with Schedule AI. It computes each installment on the income you actually earned by that date, using 22.5%, 45%, 67.5%, and 90% of the annualized tax for the first through fourth installments (IRC §6654(d)(2)). Any reduction in an early installment is added back to later ones. A second option for people with a W-2 job is to raise withholding through Form W-4, because withholding is treated as paid evenly through the year."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/index.html">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><defs><linearGradient id="hdr-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b2545"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient></defs><rect width="48" height="48" rx="11" fill="url(#hdr-bg)"/><path d="M13.5 9.5h13.2l7.3 7.3v19.2a2.5 2.5 0 0 1-2.5 2.5h-18a2.5 2.5 0 0 1-2.5-2.5V12a2.5 2.5 0 0 1 2.5-2.5Z" fill="#ffffff"/><path d="M26.7 9.5v7.3h7.3" fill="#c7d7f5"/><path d="M16.5 22.5h12.5M16.5 27.2h8.5" stroke="#1e40af" stroke-width="2.3" stroke-linecap="round"/><circle cx="32.5" cy="33.5" r="7" fill="#1d4ed8" stroke="#ffffff" stroke-width="2"/><path d="M29.4 33.6l2.1 2.1 4-4.4" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="brand-text"><strong>US Forms Desk</strong><small>Forms, calculators &amp; plain-English guides</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main menu">
+      <a href="/calculators/">Calculators</a>
+      <a href="/forms/">State Forms</a>
+      <a href="/saas/">SaaS Reviews</a>
+      <a href="/guides/">Legal &amp; Tax Guides</a>
+      <a href="/about.html">About</a>
+      <a class="nav-contact" href="/contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<section class="site-search no-print" aria-label="Site search" data-site-search data-search-root="/">
+  <div class="container site-search-inner">
+    <form class="site-search-form" role="search" action="/" method="get" data-search-form>
+      <label class="sr-only" for="site-search-input">Search US Forms Desk</label>
+      <span class="site-search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></span>
+      <input class="site-search-input" id="site-search-input" type="search" name="q" placeholder="Search calculators, forms, guides (e.g. 1099, W-9, LLC)" autocomplete="off" enterkeyhint="search" aria-controls="site-search-panel" aria-expanded="false" data-search-input>
+      <button class="site-search-clear" type="button" aria-label="Clear search" data-search-clear hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <button class="site-search-submit" type="submit" data-search-submit>Search</button>
+    </form>
+    <div class="site-search-panel" id="site-search-panel" data-search-panel data-search-state="closed" hidden>
+      <div class="ss-block ss-block-results" data-ss-results-block hidden>
+        <p class="ss-heading" role="status" aria-live="polite" data-ss-status></p>
+        <ul class="ss-results" aria-label="Search results" data-ss-results></ul>
+      </div>
+      <div class="ss-block ss-block-suggest" data-ss-suggest-block>
+        <p class="ss-heading" data-ss-suggest-title>Popular searches</p>
+        <div class="ss-chips" role="group" aria-label="Popular searches" data-ss-suggest></div>
+      </div>
+    </div>
+  </div>
+</section>
+<main id="content">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/index.html">Home</a></li><li><a href="/guides/">Legal &amp; Tax Guides</a></li><li>2027 Estimated Tax Deadlines &amp; Form 1040-ES Calculator</li></ol></nav>
+    <header class="article-header">
+      <span class="badge">Legal &amp; Tax Guide · Estimated Tax · 2027 Deadlines · Calculator</span>
+      <h1>2027 Quarterly Estimated Tax Deadlines &amp; Form 1040-ES Calculator</h1>
+      <p class="dek">The four 2027 estimated tax payments are due Thursday, April 15, Tuesday, June 15, and Wednesday, September 15, 2027, and Tuesday, January 18, 2028. This guide covers the 2027 brackets and standard deduction, the 90%/100%/110% safe harbor, self-employment tax up to the $192,300 Social Security wage base, and how to pay — with a free Form 1040-ES calculator that turns your 2027 profit into a dollar amount per quarter.</p>
+      <div class="article-meta"><span>Updated January 2, 2027</span><span>·</span><span>2027 IRS figures (Rev. Proc. 2026-35)</span><span>·</span><span>Not legal or tax advice</span></div>
+    </header>
+  </div>
+
+  <div class="container">
+    <div class="article-layout">
+      <div class="article-body">
+        <img src="/assets/og-1040-es-estimated-tax-2027.png" alt="US Forms Desk — 2027 quarterly estimated tax deadlines and Form 1040-ES calculator: April 15, June 15, September 15, 2027 and January 18, 2028; 90%/100%/110% safe harbor" width="1200" height="630" style="display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--border);margin:0 0 20px">
+
+        <div class="callout">
+          <strong class="callout-title">Key takeaways</strong>
+          <ul style="margin:8px 10px 0;padding-left:1.15em">
+            <li><strong>The 2027 due dates:</strong> <strong>Thursday, April 15, 2027</strong> · <strong>Tuesday, June 15, 2027</strong> · <strong>Wednesday, September 15, 2027</strong> · <strong>Tuesday, January 18, 2028</strong>. The fourth payment moves from January 15 because that date is a Saturday and Monday, January 17, 2028 is Martin Luther King Jr. Day (IRC §7503).</li>
+            <li><strong>January 15, 2027 is a 2026 payment — not 2027.</strong> The Friday, January 15, 2027 installment is the last one for tax year <strong>2026</strong>; choose tax year 2026 in IRS Direct Pay or your Online Account. You can skip it if you file your 2026 return and pay the full balance by <strong>Monday, February 1, 2027</strong>.</li>
+            <li><strong>The safe harbor is the smaller of 90% of your 2027 tax and 100% of your 2026 tax</strong> — <strong>110% of your 2026 tax</strong> if your 2026 adjusted gross income was over $150,000 ($75,000 if married filing separately). Meet it through withholding and on-time estimates and the IRS will not charge the underpayment penalty, even if you owe more in April 2028.</li>
+            <li><strong>No estimated payments are required</strong> if your 2027 tax minus withholding and refundable credits is under <strong>$1,000</strong>, or if you had no 2026 tax liability for a full 12-month year as a U.S. citizen or resident (IRC §6654(e)).</li>
+            <li><strong>The 2027 Form 1040-ES is not posted yet.</strong> As of January 2, 2027, the IRS's current revision is the <strong>2026 Form 1040-ES</strong> (dated February 12, 2026). The 2027 figures you need are already official: tax brackets, standard deduction and QBI thresholds in <strong>Rev. Proc. 2026-35</strong>, and the <strong>$192,300</strong> Social Security wage base from the SSA.</li>
+            <li><strong>2027 standard deduction:</strong> <strong>$16,600</strong> single and married filing separately, <strong>$33,200</strong> married filing jointly, <strong>$24,925</strong> head of household. The 10% bracket ends at <strong>$12,800</strong> of taxable income for single filers ($25,600 joint).</li>
+            <li><strong>Self-employment tax is 15.3% of 92.35% of net profit:</strong> 12.4% Social Security on up to <strong>$192,300</strong> (reduced by W-2 Social Security wages) plus 2.9% Medicare with no wage cap. A 0.9% Additional Medicare Tax starts above $200,000 single or head of household, $250,000 joint, and $125,000 married filing separately.</li>
+            <li><strong>Default example:</strong> $80,000 of 2027 Schedule C profit, single, $12,000 of 2026 tax → about <strong>$16,591.47</strong> of 2027 federal tax, a <strong>$12,000</strong> safe-harbor payment, and <strong>$3,000 per quarter</strong> (or $4,147.87 a quarter to pay the full estimate).</li>
+            <li><strong>EFTPS no longer takes individual payments.</strong> The IRS ended EFTPS payments for individuals on <strong>November 12, 2026</strong>; use IRS Direct Pay or your Online Account, or mail the Form 1040-ES voucher with a check.</li>
+          </ul>
+        </div>
+
+        <!-- Reserved ad slot: hidden until AdSense approval. Add the ad unit, then remove hidden. -->
+        <div class="ad-slot" data-ad-slot="top" hidden aria-hidden="true"></div>
+
+        <h2 id="deadlines">2027 estimated tax due dates: Q1 to Q4</h2>
+        <p>Estimated tax is paid in four installments during the year, not all at filing time. The IRS calls them first through fourth installments, and each covers the income earned in the period shown below. The dates come from <a href="https://uscode.house.gov/us/usc/t26/s6654/" rel="noopener">IRC §6654(c)(2)</a> — the 15th day of the fourth, sixth, and ninth months of the year, and the 15th day of the first month after the year ends.</p>
+        <p>For 2027 the IRS has already confirmed the four quarters on its <a href="https://www.irs.gov/payments/electronic-funds-withdrawal-for-individuals" rel="noopener">Electronic Funds Withdrawal page</a> (updated December 15, 2026): <strong>April 15, June 15, and September 15, 2027, and January 18, 2028</strong>. The 2027 Form 1040-ES package itself has not been posted yet.</p>
+        <div class="table-wrap">
+          <table class="data-table" id="deadlinesTable">
+            <thead>
+              <tr><th scope="col">Payment</th><th scope="col">Income covered</th><th scope="col">2027 due date</th><th scope="col">What to pay</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="Payment"><strong>Q1</strong></td><td data-label="Income covered">Jan 1 – Mar 31</td><td data-label="2027 due date"><strong>Thu, Apr 15, 2027</strong></td><td data-label="What to pay">25% of the required annual payment — same day as your 2026 Form 1040 or 1040-SR</td></tr>
+              <tr><td data-label="Payment"><strong>Q2</strong></td><td data-label="Income covered">Apr 1 – May 31</td><td data-label="2027 due date">Tue, Jun 15, 2027</td><td data-label="What to pay">25% of the required annual payment</td></tr>
+              <tr><td data-label="Payment"><strong>Q3</strong></td><td data-label="Income covered">Jun 1 – Aug 31</td><td data-label="2027 due date">Wed, Sep 15, 2027</td><td data-label="What to pay">25% of the required annual payment</td></tr>
+              <tr><td data-label="Payment"><strong>Q4</strong></td><td data-label="Income covered">Sep 1 – Dec 31</td><td data-label="2027 due date"><strong>Tue, Jan 18, 2028</strong></td><td data-label="What to pay">25%; skip if you file your 2027 return and pay in full by Jan 31, 2028 (§6654(h))</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">Sources: IRC §6654(c)(2) and §7503; IRS Electronic Funds Withdrawal for individuals (2027 Form 1040-ES quarters); Publication 509 (2027), Tax Calendars; Publication 505 (2026). Every 2027 installment is a regular business day, so no other weekend or holiday shift applies.</p>
+        <ul>
+          <li><strong>Q1 — Thursday, April 15, 2027.</strong> This is also the due date for your 2026 Form 1040 or 1040-SR. Paying the 2026 balance and the first 2027 installment is two separate payments: choose the 2026 income tax payment for the balance and <strong>Form 1040-ES estimated tax, tax year 2027</strong> for the installment.</li>
+          <li><strong>Q2 — Tuesday, June 15, 2027.</strong> Covers April and May only. The IRS periods are not even three-month quarters: the first is three months (January–March), the second is two months (April–May), the third is three months (June–August), and the last is four months (September–December).</li>
+          <li><strong>Q3 — Wednesday, September 15, 2027.</strong> Covers June through August.</li>
+          <li><strong>Q4 — Tuesday, January 18, 2028.</strong> September through December 2027. The statute sets January 15, but January 15, 2028 is a Saturday and Monday, January 17 is Martin Luther King Jr. Day, so <a href="https://uscode.house.gov/us/usc/t26/s7503/" rel="noopener">IRC §7503</a> moves the deadline to the next business day.</li>
+          <li><strong>Skip the last payment if you file early.</strong> You do not have to make the January 18, 2028 payment if you file your 2027 return and pay the entire balance due by <strong>Monday, January 31, 2028</strong> (<a href="https://uscode.house.gov/us/usc/t26/s6654/" rel="noopener">IRC §6654(h)</a>). This exception applies only to the fourth installment.</li>
+        </ul>
+
+        <h3 id="january-15">Don't mix up January 15, 2027: that payment is for tax year 2026</h3>
+        <p>Two January dates sit close together, and paying the wrong tax year is a common and fixable mistake. The installment due <strong>Friday, January 15, 2027</strong> is the fourth and final <strong>2026</strong> estimated tax payment, made with the 2026 Form 1040-ES voucher or online by selecting tax year 2026. The first 2027 payment is not due until April 15, 2027.</p>
+        <p>You can skip the January 15, 2027 payment if you file your 2026 return and pay everything owed by <strong>Monday, February 1, 2027</strong> — January 31, 2027 is a Sunday, so §7503 moves the date. That rule is the same §6654(h) exception that applies to the fourth 2027 installment in January 2028.</p>
+        <div class="table-wrap">
+          <table class="data-table" id="januaryCompareTable">
+            <thead>
+              <tr><th scope="col">Payment</th><th scope="col">Tax year</th><th scope="col">Due date</th><th scope="col">Skip rule</th><th scope="col">Online selection</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="Payment"><strong>Fourth installment</strong></td><td data-label="Tax year">2026</td><td data-label="Due date"><strong>Fri, Jan 15, 2027</strong></td><td data-label="Skip rule">Skip if you file the 2026 return and pay in full by Mon, Feb 1, 2027</td><td data-label="Online selection">Form 1040-ES · tax year <strong>2026</strong></td></tr>
+              <tr><td data-label="Payment"><strong>First installment</strong></td><td data-label="Tax year">2027</td><td data-label="Due date"><strong>Thu, Apr 15, 2027</strong></td><td data-label="Skip rule">None — the skip rule applies only to the fourth installment</td><td data-label="Online selection">Form 1040-ES · tax year <strong>2027</strong></td></tr>
+              <tr><td data-label="Payment"><strong>Fourth installment</strong></td><td data-label="Tax year">2027</td><td data-label="Due date"><strong>Tue, Jan 18, 2028</strong></td><td data-label="Skip rule">Skip if you file the 2027 return and pay in full by Mon, Jan 31, 2028</td><td data-label="Online selection">Form 1040-ES · tax year <strong>2027</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">Sources: 2026 Form 1040-ES, Payment Due Dates and footnote; Publication 509 (2027), January 15 entry; IRC §6654(h) and §7503.</p>
+
+        <figure style="margin:0 0 1.6em;padding:0">
+          <img src="/assets/charts/1040-es-2027-payment-calendar.png" alt="Chart: 2027 estimated tax calendar — Q1 Thursday April 15, 2027, Q2 Tuesday June 15, 2027, Q3 Wednesday September 15, 2027, Q4 Tuesday January 18, 2028; default example $3,000 required per quarter or $4,147.87 full estimate; January 15, 2027 is the 2026 fourth installment" width="1000" height="560" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--border)">
+          <figcaption class="small" style="margin-top:8px">2027 due dates from IRC §6654(c)(2) and the IRS Electronic Funds Withdrawal page (updated December 15, 2026). Amounts match the calculator defaults on this page ($80,000 profit, single, $12,000 of 2026 tax, no withholding).</figcaption>
+        </figure>
+
+        <h2 id="who-pays">Who has to pay 2027 estimated tax</h2>
+        <p>You generally must make 2027 estimated tax payments if both tests are true: you expect to owe <strong>at least $1,000</strong> in tax for 2027 after subtracting your withholding and refundable credits, and your withholding and refundable credits will be less than the smaller of <strong>90% of your 2027 tax</strong> or <strong>100% of the tax on your 2026 return</strong> (110% if your 2026 AGI was over $150,000, or over $75,000 if married filing separately).</p>
+        <p>The rule reaches anyone whose income is not fully covered by withholding: sole proprietors and single-member LLCs filing <a href="/guides/schedule-c-deduction-checklist-calculator.html">Schedule C</a>, partners, S corporation shareholders, gig and platform workers, landlords, investors with interest, dividends or capital gains, and retirees whose pension withholding is too low. Employees with a side business can cover the extra tax by asking their employer to withhold more on <a href="https://www.irs.gov/individuals/tax-withholding-estimator" rel="noopener">Form W-4</a> instead of sending quarterly payments.</p>
+        <div class="table-wrap">
+          <table class="data-table" id="safeHarborTable">
+            <thead>
+              <tr><th scope="col">Rule</th><th scope="col">What it says for 2027</th><th scope="col">Where it comes from</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="Rule"><strong>90% current-year test</strong></td><td data-label="What it says for 2027">Pay at least 90% of the tax shown on your 2027 return through withholding and timely estimated payments.</td><td data-label="Where it comes from">IRC §6654(d)(1)(B)(i)</td></tr>
+              <tr><td data-label="Rule"><strong>100% prior-year test</strong></td><td data-label="What it says for 2027">Or pay 100% of the total tax shown on your 2026 return (Form 1040 or 1040-SR, line 24). Your 2026 return must cover a full 12 months.</td><td data-label="Where it comes from">IRC §6654(d)(1)(B)(ii)</td></tr>
+              <tr><td data-label="Rule"><strong>110% prior-year test for higher incomes</strong></td><td data-label="What it says for 2027">If your 2026 adjusted gross income was more than <strong>$150,000</strong> ($75,000 if married filing separately for 2027), the prior-year test becomes <strong>110%</strong> of your 2026 tax. The threshold is not indexed for inflation.</td><td data-label="Where it comes from">IRC §6654(d)(1)(C); 1040-ES instructions</td></tr>
+              <tr><td data-label="Rule"><strong>Required annual payment</strong></td><td data-label="What it says for 2027">The <strong>smaller</strong> of the two tests above. Each of the four installments is 25% of that amount (IRC §6654(d)(1)(A)).</td><td data-label="Where it comes from">IRC §6654(d)(1)</td></tr>
+              <tr><td data-label="Rule"><strong>Under $1,000 exception</strong></td><td data-label="What it says for 2027">No penalty if the tax shown on the 2027 return, minus the §31 withholding credit, is under $1,000 — even if neither safe harbor is met.</td><td data-label="Where it comes from">IRC §6654(e)(1)</td></tr>
+              <tr><td data-label="Rule"><strong>No 2026 liability exception</strong></td><td data-label="What it says for 2027">No penalty if 2026 was a full 12-month year, you had no tax liability for 2026, and you were a U.S. citizen or resident for all of 2026.</td><td data-label="Where it comes from">IRC §6654(e)(2)</td></tr>
+              <tr><td data-label="Rule"><strong>Withholding counts evenly</strong></td><td data-label="What it says for 2027">W-2 withholding is treated as paid in equal parts on each of the four due dates unless you show the actual withholding dates. Extra W-4 withholding late in the year can therefore cure an earlier shortfall.</td><td data-label="Where it comes from">IRC §6654(g)(1)</td></tr>
+              <tr><td data-label="Rule"><strong>Uneven income</strong></td><td data-label="What it says for 2027">If your income arrives unevenly, the annualized income installment method can lower an early installment. File Form 2210 with Schedule AI.</td><td data-label="Where it comes from">IRC §6654(d)(2); Form 2210 Schedule AI</td></tr>
+              <tr><td data-label="Rule"><strong>Farmers and fishermen</strong></td><td data-label="What it says for 2027">If at least two-thirds of gross income is from farming or fishing, only one installment is due — January 15, 2028, moved to Tuesday, January 18, 2028 under §7503 — at 66⅔% of the required annual payment, or file the 2027 return and pay by March 1, 2028.</td><td data-label="Where it comes from">IRC §6654(i)</td></tr>
+              <tr><td data-label="Rule"><strong>Fourth-installment skip</strong></td><td data-label="What it says for 2027">No penalty on the fourth installment if you file your 2027 return and pay the balance in full by January 31, 2028.</td><td data-label="Where it comes from">IRC §6654(h)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">Sources: 26 U.S.C. §6654; IRS <a href="https://www.irs.gov/faqs/estimated-tax/individuals/individuals" rel="noopener">Estimated tax FAQs — Individuals</a>; <a href="https://www.irs.gov/publications/p505" rel="noopener">Publication 505 (2026)</a>, chapter 2. "Tax" for this test is the total tax on your return after nonrefundable credits, excluding the §31 withholding credit (§6654(f)).</p>
+
+        <h2 id="how-much">How much to pay: the 2027 figures behind the 1040-ES worksheet</h2>
+        <p>The Form 1040-ES worksheet is a compact estimate of your whole 2027 return. It starts with expected adjusted gross income, subtracts your standard or itemized deductions and the qualified business income (QBI) deduction, applies the 2027 rate schedule, and then adds self-employment tax and any additional Medicare tax. The table lists each piece and the 2027 number that drives it.</p>
+        <div class="table-wrap">
+          <table class="data-table" id="componentsTable">
+            <thead>
+              <tr><th scope="col">Piece of the estimate</th><th scope="col">2027 rule</th><th scope="col">Where it sits on Form 1040-ES</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="Piece of the estimate"><strong>Net self-employment profit</strong></td><td data-label="2027 rule">Schedule C line 31 (or partnership K-1 box 14 code A). This is the starting point for both income tax and self-employment tax.</td><td data-label="Where it sits on Form 1040-ES">Self-employment worksheet, line 1a</td></tr>
+              <tr><td data-label="Piece of the estimate"><strong>Net earnings from self-employment</strong></td><td data-label="2027 rule">92.35% of net profit. If the result is under $400, no self-employment tax is due.</td><td data-label="Where it sits on Form 1040-ES">Self-employment worksheet, line 3</td></tr>
+              <tr><td data-label="Piece of the estimate"><strong>Social Security part of SE tax</strong></td><td data-label="2027 rule">12.4% on net earnings up to the <strong>$192,300</strong> wage base, reduced by W-2 wages subject to Social Security tax.</td><td data-label="Where it sits on Form 1040-ES">Self-employment worksheet, lines 5–9</td></tr>
+              <tr><td data-label="Piece of the estimate"><strong>Medicare part of SE tax</strong></td><td data-label="2027 rule">2.9% on all net earnings — no wage cap.</td><td data-label="Where it sits on Form 1040-ES">Self-employment worksheet, line 4</td></tr>
+              <tr><td data-label="Piece of the estimate"><strong>Half of SE tax deduction</strong></td><td data-label="2027 rule">Deduct 50% of your self-employment tax when you figure AGI.</td><td data-label="Where it sits on Form 1040-ES">Self-employment worksheet, line 11</td></tr>
+              <tr><td data-label="Piece of the estimate"><strong>Standard deduction</strong></td><td data-label="2027 rule">$16,600 single · $33,200 married filing jointly · $24,925 head of household · $16,600 married filing separately. Add $1,700 if you are 65 or older or blind ($2,100 if unmarried).</td><td data-label="Where it sits on Form 1040-ES">Estimated tax worksheet, line 2a</td></tr>
+              <tr><td data-label="Piece of the estimate"><strong>QBI deduction</strong></td><td data-label="2027 rule">Up to 20% of qualified business income, capped at 20% of taxable income. The 2027 thresholds are $208,300 single and head of household, $416,600 joint, $208,325 separate.</td><td data-label="Where it sits on Form 1040-ES">Estimated tax worksheet, line 2b</td></tr>
+              <tr><td data-label="Piece of the estimate"><strong>Federal income tax</strong></td><td data-label="2027 rule">The 2027 rate schedule on taxable income (table below).</td><td data-label="Where it sits on Form 1040-ES">Estimated tax worksheet, line 4</td></tr>
+              <tr><td data-label="Piece of the estimate"><strong>Additional Medicare Tax</strong></td><td data-label="2027 rule">0.9% on W-2 Medicare wages plus self-employment earnings above $200,000 single or head of household, $250,000 joint, $125,000 separate.</td><td data-label="Where it sits on Form 1040-ES">Estimated tax worksheet, line 10 (Form 8959)</td></tr>
+              <tr><td data-label="Piece of the estimate"><strong>Withholding</strong></td><td data-label="2027 rule">Federal income tax withheld from W-2 jobs, pensions and other payments. Treated as paid ratably across the four due dates.</td><td data-label="Where it sits on Form 1040-ES">Estimated tax worksheet, line 13</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">Sources: 2026 Form 1040-ES worksheets (the same lines carry into 2027); Rev. Proc. 2026-35 §§3.01, 3.15, 3.28; SSA 2027 COLA fact sheet; Schedule SE (Form 1040) 2026; Instructions for Form 8959 (2026).</p>
+
+        <h3 id="key-numbers">2027 numbers that set your quarterly payment</h3>
+        <div class="table-wrap">
+          <table class="data-table" id="keyNumbersTable">
+            <thead>
+              <tr><th scope="col">Figure</th><th scope="col">2027 amount</th><th scope="col">Official source</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="Figure"><strong>Standard deduction (2027)</strong></td><td data-label="2027 amount">$16,600 single and married filing separately · $33,200 married filing jointly · $24,925 head of household</td><td data-label="Official source">Rev. Proc. 2026-35 §3.15; IR-2026-133</td></tr>
+              <tr><td data-label="Figure"><strong>Top of the 10% bracket</strong></td><td data-label="2027 amount">$12,800 single and separate · $25,600 joint · $18,250 head of household</td><td data-label="Official source">Rev. Proc. 2026-35 §3.01</td></tr>
+              <tr><td data-label="Figure"><strong>Top of the 24% bracket</strong></td><td data-label="2027 amount">$208,325 single and separate · $416,650 joint · $208,300 head of household</td><td data-label="Official source">Rev. Proc. 2026-35 §3.01</td></tr>
+              <tr><td data-label="Figure"><strong>QBI deduction threshold</strong></td><td data-label="2027 amount">$208,300 single and head of household · $416,600 joint · $208,325 separate</td><td data-label="Official source">Rev. Proc. 2026-35 §3.28</td></tr>
+              <tr><td data-label="Figure"><strong>QBI phase-in ends</strong></td><td data-label="2027 amount">$283,300 single and head of household · $566,600 joint · $283,325 separate</td><td data-label="Official source">Rev. Proc. 2026-35 §3.28</td></tr>
+              <tr><td data-label="Figure"><strong>Social Security wage base</strong></td><td data-label="2027 amount">$192,300 (2026: $184,500)</td><td data-label="Official source">SSA 2027 COLA fact sheet; Federal Register, October 26, 2026</td></tr>
+              <tr><td data-label="Figure"><strong>Self-employment tax rate</strong></td><td data-label="2027 amount">15.3% — 12.4% Social Security + 2.9% Medicare — on 92.35% of net profit</td><td data-label="Official source">Schedule SE (2026); SSA 2027 COLA fact sheet</td></tr>
+              <tr><td data-label="Figure"><strong>Additional Medicare Tax threshold</strong></td><td data-label="2027 amount">$200,000 single and head of household · $250,000 joint · $125,000 separate</td><td data-label="Official source">Instructions for Form 8959 (2026); IRS Topic no. 560</td></tr>
+              <tr><td data-label="Figure"><strong>110% prior-year safe-harbor threshold</strong></td><td data-label="2027 amount">2026 adjusted gross income over $150,000 ($75,000 if married filing separately)</td><td data-label="Official source">IRC §6654(d)(1)(C)</td></tr>
+              <tr><td data-label="Figure"><strong>$1,000 estimated tax threshold</strong></td><td data-label="2027 amount">No penalty if the 2027 tax minus withholding is under $1,000</td><td data-label="Official source">IRC §6654(e)(1)</td></tr>
+              <tr><td data-label="Figure"><strong>Underpayment interest rate, Q1 2027</strong></td><td data-label="2027 amount">8% a year, compounded daily (the IRS resets the rate each quarter)</td><td data-label="Official source">Rev. Rul. 2026-25; IR-2026-144</td></tr>
+              <tr><td data-label="Figure"><strong>2027 Form 1040-ES status</strong></td><td data-label="2027 amount">Not posted as of January 2, 2027; the IRS's current revision is the 2026 Form 1040-ES (February 12, 2026)</td><td data-label="Official source">IRS — About Form 1040-ES (last reviewed December 9, 2026)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">Checked January 2, 2027 on IRS.gov, SSA.gov and the U.S. Code. The 2027 Form 1040-ES package is not yet posted; these figures come from Rev. Proc. 2026-35 (IR-2026-133), the SSA 2027 COLA fact sheet, Rev. Rul. 2026-25 (IR-2026-144), and the statute.</p>
+
+        <h3 id="brackets">2027 federal income tax brackets</h3>
+        <p>These are the 2027 rate schedules for taxable income after deductions — the brackets the Form 1040-ES worksheet uses on line 4. They are adjusted for inflation from 2026 under Rev. Proc. 2026-35.</p>
+        <div class="table-wrap">
+          <table class="data-table" id="bracketsTable">
+            <thead>
+              <tr><th scope="col">Rate</th><th scope="col">Single</th><th scope="col">Married filing jointly</th><th scope="col">Head of household</th><th scope="col">Married filing separately</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="Rate"><strong>10%</strong></td><td data-label="Single">$0 – $12,800</td><td data-label="Married filing jointly">$0 – $25,600</td><td data-label="Head of household">$0 – $18,250</td><td data-label="Married filing separately">$0 – $12,800</td></tr>
+              <tr><td data-label="Rate"><strong>12%</strong></td><td data-label="Single">$12,800 – $52,025</td><td data-label="Married filing jointly">$25,600 – $104,050</td><td data-label="Head of household">$18,250 – $69,650</td><td data-label="Married filing separately">$12,800 – $52,025</td></tr>
+              <tr><td data-label="Rate"><strong>22%</strong></td><td data-label="Single">$52,025 – $109,125</td><td data-label="Married filing jointly">$104,050 – $218,250</td><td data-label="Head of household">$69,650 – $109,100</td><td data-label="Married filing separately">$52,025 – $109,125</td></tr>
+              <tr><td data-label="Rate"><strong>24%</strong></td><td data-label="Single">$109,125 – $208,325</td><td data-label="Married filing jointly">$218,250 – $416,650</td><td data-label="Head of household">$109,100 – $208,300</td><td data-label="Married filing separately">$109,125 – $208,325</td></tr>
+              <tr><td data-label="Rate"><strong>32%</strong></td><td data-label="Single">$208,325 – $264,550</td><td data-label="Married filing jointly">$416,650 – $529,100</td><td data-label="Head of household">$208,300 – $264,550</td><td data-label="Married filing separately">$208,325 – $264,550</td></tr>
+              <tr><td data-label="Rate"><strong>35%</strong></td><td data-label="Single">$264,550 – $661,375</td><td data-label="Married filing jointly">$529,100 – $793,650</td><td data-label="Head of household">$264,550 – $661,350</td><td data-label="Married filing separately">$264,550 – $396,825</td></tr>
+              <tr><td data-label="Rate"><strong>37%</strong></td><td data-label="Single">Over $661,375</td><td data-label="Married filing jointly">Over $793,650</td><td data-label="Head of household">Over $661,350</td><td data-label="Married filing separately">Over $396,825</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">Source: Rev. Proc. 2026-35 §3.01 (tax rate tables under §1(j)(2)) and IR-2026-133. Taxable income ranges are for tax year 2027, returns filed in 2028.</p>
+        <p><strong>What the calculator leaves out.</strong> The estimate on this page assumes the 2027 standard deduction, no itemized deductions (including the up-to-$1,000 cash charitable deduction for non-itemizers), no credits, no other income or adjustments, no state income tax, and no alternative minimum tax or net investment income tax. For the QBI deduction it uses the simplified 20%-of-QBI calculation; above the 2027 threshold a specified service business may lose the deduction and other businesses face wage and capital limits. If any of those applies to you, treat the result as a starting point and confirm the numbers with a tax professional.</p>
+
+        <!-- Reserved affiliate slot (hidden until approval): mid-article, after the 2027 brackets. -->
+        <div class="aff-slot-wrap" data-aff-category="tax_software" hidden></div>
+
+        <h2 id="calculator">2027 Form 1040-ES estimated tax &amp; safe harbor calculator</h2>
+        <p>Enter your expected 2027 Schedule C profit, any W-2 wages and withholding, your filing status, and your 2026 total tax. The calculator builds the estimate from the 2027 brackets, the 2027 standard deduction, self-employment tax on 92.35% of profit (12.4% Social Security up to $192,300, 2.9% Medicare), and the 0.9% Additional Medicare Tax. It then compares the two safe harbors — 90% of your 2027 tax and 100% or 110% of your 2026 tax — and shows the required payment for each of the four 2027 quarters.</p>
+        <p>The 2027 Form 1040-ES has not been posted yet. The calculator applies the official 2027 figures (Rev. Proc. 2026-35 and the $192,300 wage base) to the same worksheet lines the 2026 package uses, so you can plan now and re-run your numbers when the 2027 form appears.</p>
+
+        <section class="calc-shell" aria-labelledby="es-calc-title">
+          <h3 id="es-calc-title" class="mt-0">Your 2027 estimated tax &amp; safe harbor</h3>
+          <p class="calc-sub">Results update as you type. Amounts are in US dollars.</p>
+
+          <h4 class="es-group">Income and filing</h4>
+          <div class="calc-grid three">
+            <div class="field">
+              <label for="esStatus">Filing status (2027)</label>
+              <select id="esStatus">
+                <option value="single" selected>Single</option>
+                <option value="mfj">Married filing jointly</option>
+                <option value="hoh">Head of household</option>
+                <option value="mfs">Married filing separately</option>
+              </select>
+              <span class="hint">Sets the 2027 tax brackets, standard deduction, and safe-harbor tests.</span>
+            </div>
+            <div class="field">
+              <label for="esProfit">Expected 2027 net self-employment profit (Schedule C line 31)</label>
+              <div class="input-prefix"><span>$</span><input id="esProfit" type="number" inputmode="decimal" min="0" step="1000" value="80000"></div>
+              <span class="hint">Profit after business expenses. A loss is entered as $0 here.</span>
+            </div>
+            <div class="field">
+              <label for="esWages">W-2 wages subject to Social Security and Medicare (2027)</label>
+              <div class="input-prefix"><span>$</span><input id="esWages" type="number" inputmode="decimal" min="0" step="1000" value="0"></div>
+              <span class="hint">Reduces the $192,300 Social Security wage base left for self-employment tax.</span>
+            </div>
+            <div class="field">
+              <label for="esWithheld">Federal income tax withheld from W-2 jobs (2027)</label>
+              <div class="input-prefix"><span>$</span><input id="esWithheld" type="number" inputmode="decimal" min="0" step="500" value="0"></div>
+              <span class="hint">Counts toward the safe harbor evenly across the four due dates.</span>
+            </div>
+            <div class="field">
+              <label for="esPriorTax">2026 total tax (Form 1040 line 24)</label>
+              <div class="input-prefix"><span>$</span><input id="esPriorTax" type="number" inputmode="decimal" min="0" step="500" value="12000"></div>
+              <span class="hint">The tax shown on your 2026 return — the prior-year safe harbor.</span>
+            </div>
+            <div class="field">
+              <label for="esPriorHigh">2026 adjusted gross income</label>
+              <select id="esPriorHigh">
+                <option value="no" selected>$150,000 or less ($75,000 MFS)</option>
+                <option value="yes">More than $150,000 ($75,000 MFS)</option>
+              </select>
+              <span class="hint">Over the threshold, the prior-year safe harbor rises from 100% to 110%.</span>
+            </div>
+          </div>
+
+          <h4 class="es-group">Deduction option</h4>
+          <label class="es-check" for="esQbi">
+            <input type="checkbox" id="esQbi" checked>
+            <span><span class="es-check-title">Apply the 20% qualified business income (QBI) deduction</span><span class="es-check-sub">Most sole proprietors under the 2027 threshold ($208,300 single / $416,600 joint) can take it. Uncheck to see the estimate without it. The calculator does not model the SSTB phase-out or wage limits above the threshold.</span></span>
+          </label>
+
+          <div class="calc-results" aria-live="polite">
+            <div class="result-hero">
+              <div>
+                <p class="result-label" id="esHeroLabel">Required quarterly payment — safe harbor</p>
+                <p class="result-value" id="esHeroValue">$3,000.00</p>
+                <p class="result-sub" id="esHeroSub">Pay $3,000.00 four times: Apr 15, 2027 · Jun 15, 2027 · Sep 15, 2027 · Jan 18, 2028 · Full 2027 estimate: $4,147.87 per quarter</p>
+              </div>
+              <div>
+                <p class="result-label">Total 2027 estimated tax</p>
+                <p class="result-value" id="esHeroTotal">$16,591.47</p>
+                <p class="result-sub" id="esHeroTotalSub">Income tax $5,287.83 + SE tax $11,303.64 + Additional Medicare $0.00</p>
+              </div>
+            </div>
+            <div class="result-grid four">
+              <div class="result-item">
+                <p class="result-label">Safe-harbor annual payment</p>
+                <p class="result-number" id="esTileSafe">$12,000.00</p>
+                <p class="result-note" id="esTileSafeNote">Smaller of the two tests below · 25% due each quarter</p>
+              </div>
+              <div class="result-item">
+                <p class="result-label">90% of 2027 estimated tax</p>
+                <p class="result-number" id="esTile90">$14,932.32</p>
+                <p class="result-note" id="esTile90Note">Current-year safe-harbor test (90% of 2027 tax)</p>
+              </div>
+              <div class="result-item">
+                <p class="result-label" id="esTilePriorLabel">100% of 2026 total tax</p>
+                <p class="result-number" id="esTilePrior">$12,000.00</p>
+                <p class="result-note" id="esTilePriorNote">2026 AGI $150,000 or less ($75,000 MFS) — 100% test</p>
+              </div>
+              <div class="result-item">
+                <p class="result-label">Full 2027 estimate per quarter</p>
+                <p class="result-number" id="esTileFull">$4,147.87</p>
+                <p class="result-note" id="esTileFullNote">Paying the full $16,591.47 estimate leaves no balance due in April 2028</p>
+              </div>
+            </div>
+
+            <h4 class="es-group" id="esScheduleTitle">Your 2027 payment schedule</h4>
+            <div class="table-wrap">
+              <table class="data-table breakdown-table" id="esScheduleTable">
+                <thead>
+                  <tr><th scope="col">Payment</th><th scope="col">Due date</th><th scope="col">Required payment</th><th scope="col">Full estimate</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td data-label="Installment"><strong>Q1</strong> · Jan 1–Mar 31</td><td data-label="Due date">Thu, Apr 15, 2027</td><td data-label="Required payment" id="esQ1Req">$3,000.00</td><td data-label="Full estimate" id="esQ1Full">$4,147.87</td></tr>
+                  <tr><td data-label="Installment"><strong>Q2</strong> · Apr 1–May 31</td><td data-label="Due date">Tue, Jun 15, 2027</td><td data-label="Required payment" id="esQ2Req">$3,000.00</td><td data-label="Full estimate" id="esQ2Full">$4,147.87</td></tr>
+                  <tr><td data-label="Installment"><strong>Q3</strong> · Jun 1–Aug 31</td><td data-label="Due date">Wed, Sep 15, 2027</td><td data-label="Required payment" id="esQ3Req">$3,000.00</td><td data-label="Full estimate" id="esQ3Full">$4,147.87</td></tr>
+                  <tr><td data-label="Installment"><strong>Q4</strong> · Sep 1–Dec 31</td><td data-label="Due date">Tue, Jan 18, 2028</td><td data-label="Required payment" id="esQ4Req">$3,000.00</td><td data-label="Full estimate" id="esQ4Full">$4,147.87</td></tr>
+                  <tr class="es-total-row"><td data-label="Installment"><strong>Total for 2027</strong></td><td data-label="Due date">4 payments</td><td data-label="Required payment"><strong id="esTotalReq">$12,000.00</strong></td><td data-label="Full estimate"><strong id="esTotalFull">$16,591.47</strong></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="calc-inline-note">The Q4 payment is not required if you file your 2027 return and pay the balance in full by Monday, January 31, 2028 (IRC §6654(h)). The Q1 2027 payment is due the same day as your 2026 return, April 15, 2027 — pay them as two separate transactions.</p>
+
+            <h4 class="es-group">How the estimate is built (Form 1040-ES worksheet, 2027)</h4>
+            <div class="table-wrap">
+              <table class="data-table breakdown-table" id="esBreakdownTable">
+                <thead>
+                  <tr><th scope="col">Line</th><th scope="col">Amount</th><th scope="col">How it is figured</th></tr>
+                </thead>
+                <tbody id="esBreakdownBody">
+                  <tr><td data-label="Line">Net self-employment profit (Schedule C line 31)</td><td data-label="Amount">$80,000.00</td><td data-label="How it is figured">Expected 2027 profit after business expenses</td></tr>
+                  <tr><td data-label="Line">Net earnings from self-employment (92.35%)</td><td data-label="Amount">$73,880.00</td><td data-label="How it is figured">Schedule SE line 4a; only this share is taxed</td></tr>
+                  <tr><td data-label="Line">Self-employment tax — Social Security (12.4%)</td><td data-label="Amount">$9,161.12</td><td data-label="How it is figured">On up to $192,300 minus W-2 Social Security wages</td></tr>
+                  <tr><td data-label="Line">Self-employment tax — Medicare (2.9%)</td><td data-label="Amount">$2,142.52</td><td data-label="How it is figured">No wage limit</td></tr>
+                  <tr><td data-label="Line">Deduction for one-half of self-employment tax</td><td data-label="Amount">−$5,651.82</td><td data-label="How it is figured">Subtracted from income (Schedule 1 line 15)</td></tr>
+                  <tr><td data-label="Line">Adjusted gross income (expected 2027)</td><td data-label="Amount">$74,348.18</td><td data-label="How it is figured">Net profit + W-2 wages − half SE tax</td></tr>
+                  <tr><td data-label="Line">Standard deduction (2027)</td><td data-label="Amount">$16,600.00</td><td data-label="How it is figured">Single $16,600 · MFJ $33,200 · HOH $24,925 · MFS $16,600</td></tr>
+                  <tr><td data-label="Line">Qualified business income deduction (20%)</td><td data-label="Amount">$11,549.64</td><td data-label="How it is figured">20% of QBI, capped at 20% of taxable income</td></tr>
+                  <tr><td data-label="Line">Taxable income</td><td data-label="Amount">$46,198.54</td><td data-label="How it is figured">AGI − standard deduction − QBI deduction</td></tr>
+                  <tr><td data-label="Line">Federal income tax (2027 rate schedule)</td><td data-label="Amount">$5,287.83</td><td data-label="How it is figured">Rev. Proc. 2026-35 brackets for single</td></tr>
+                  <tr><td data-label="Line">Additional Medicare Tax (0.9%)</td><td data-label="Amount">$0.00</td><td data-label="How it is figured">Above $200,000 single/HOH · $250,000 MFJ · $125,000 MFS</td></tr>
+                  <tr class="es-total-row"><td data-label="Line">Total 2027 estimated tax</td><td data-label="Amount"><strong>$16,591.47</strong></td><td data-label="How it is figured">Income tax + self-employment tax + Additional Medicare</td></tr>
+                  <tr><td data-label="Line">Federal income tax withheld from W-2 (2027)</td><td data-label="Amount">$0.00</td><td data-label="How it is figured">Treated as paid evenly across the four due dates</td></tr>
+                  <tr><td data-label="Line">2027 tax after withholding</td><td data-label="Amount">$16,591.47</td><td data-label="How it is figured">The full amount the 1040-ES payments should cover</td></tr>
+                  <tr><td data-label="Line">90% of 2027 estimated tax</td><td data-label="Amount">$14,932.32</td><td data-label="How it is figured">First safe-harbor test</td></tr>
+                  <tr><td data-label="Line">100% of 2026 total tax</td><td data-label="Amount">$12,000.00</td><td data-label="How it is figured">Second safe-harbor test (Form 1040 line 24)</td></tr>
+                  <tr><td data-label="Line">Required annual payment (smaller of the two)</td><td data-label="Amount">$12,000.00</td><td data-label="How it is figured">IRC §6654(d)(1)(B)</td></tr>
+                  <tr><td data-label="Line">Remaining after withholding</td><td data-label="Amount">$12,000.00</td><td data-label="How it is figured">Line 14a of the 1040-ES worksheet</td></tr>
+                  <tr class="es-total-row"><td data-label="Line">Required quarterly payment (÷ 4)</td><td data-label="Amount"><strong>$3,000.00</strong></td><td data-label="How it is figured">Due Apr 15 · Jun 15 · Sep 15, 2027 · Jan 18, 2028</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div id="esWarning" class="callout callout-warn result-warning" hidden></div>
+            <p class="small" id="esNote" style="margin-top:12px">$80,000.00 of net self-employment profit (single) produces $16,591.47 of estimated 2027 federal tax: $11,303.64 self-employment tax and $5,287.83 income tax. The required annual payment is the smaller of $14,932.32 (90% of 2027 tax) and $12,000.00 (100% of your 2026 tax): $12,000.00, or $3,000.00 per quarter. Paying the full estimate would be $4,147.87 per quarter. Paying only the safe harbor leaves $4,591.47 to pay with your 2027 return in April 2028. Assumes the 2027 standard deduction, the 20% QBI deduction, no credits, no itemized deductions, no other income or adjustments, and no state tax. Not legal or tax advice.</p>
+            <div class="calc-actions">
+              <button type="button" class="btn btn-secondary btn-sm" id="esReset">Reset calculator</button>
+              <span class="calc-live-note">Defaults: 2027, single, $80,000 Schedule C profit, $0 W-2 wages, $12,000 of 2026 tax, 2026 AGI $150,000 or less.</span>
+            </div>
+            <p class="small"><strong>Not legal, tax, or accounting advice.</strong> Figures use the 2027 federal brackets, standard deduction and QBI thresholds in Rev. Proc. 2026-35, the 2027 Social Security wage base of $192,300, and the 90%/100%/110% safe harbor in IRC §6654(d). The estimate assumes the standard deduction, the simplified 20% QBI deduction (when checked), no credits, no itemized deductions, no other income or adjustments, and no state income tax. It does not model the AMT, the net investment income tax, the QBI phase-in limits, or the new minimum QBI deduction. Confirm your numbers with a tax professional before paying.</p>
+          </div>
+        </section>
+
+        <!-- Reserved affiliate slot (hidden until approval): directly below the calculator results. -->
+        <div class="aff-slot-wrap" data-aff-category="tax_software" hidden></div>
+
+        <!-- Affiliate CTA slot (tax software network): hidden while affiliate-config.js is enabled:false. Turn the config on and paste the approved https:// tracking URL to reveal the button and its adjacent FTC disclosure. -->
+        <aside class="aff-cta no-print" data-affiliate-slot="awin-placeholder" data-aff-category="tax_software" data-guide-slug="2027-estimated-tax-deadlines-1040-es-calculator" hidden aria-label="Partner offer">
+          <p class="aff-cta-eyebrow" data-aff-label>Partner offer</p>
+          <p class="aff-cta-title">Tax software that handles Schedule C and estimated tax</p>
+          <p class="aff-cta-copy">Software that imports your 1099 income and expenses, runs the self-employment tax worksheet, and prints the year's 1040-ES vouchers. Our 2027 pricing comparison shows what six services charge for a Schedule C return.</p>
+          <a class="btn btn-primary btn-sm aff-cta-btn" data-aff-link hidden>Visit partner →</a>
+          <p class="aff-cta-disclosure" data-aff-disclosure>Affiliate disclosure: We may earn a commission if you sign up through partner links at no extra cost to you.</p>
+        </aside>
+
+        <p>Planning the rest of your 2026 return? Our <a href="/guides/2026-year-end-tax-checklist-january-2027-deadlines.html">2026 year-end tax checklist for January 2027 deadlines</a> covers the January 15, 2027 Q4 payment, the February 1, 2027 1099-NEC and W-2 deadline, and a 2026 safe-harbor checker. To lower the profit you will report on Schedule C, see the <a href="/guides/schedule-c-deduction-checklist-calculator.html">Schedule C deduction checklist and calculator</a>, and to compare how self-employment tax and income tax break down on 1099 profit, run the <a href="/calculators/contractor-tax-calc.html">1099 contractor tax calculator</a>.</p>
+
+        <!-- $14 Compliance Kit — Early Access waitlist (price-reveal CTA; interest-only, no email or payment backend yet). -->
+        <section class="kit-cta no-print" data-kit-cta data-guide-slug="2027-estimated-tax-deadlines-1040-es-calculator" data-cta-location="after_calculator" aria-label="2027 Compliance Kit — Early Access waitlist">
+          <p class="kit-cta-eyebrow">2027 Compliance Kit · Early Access</p>
+          <p class="kit-cta-title">The 2027 Compliance Kit — Schedule C deduction trackers, <span class="kit-cta-price">$14</span> at launch</p>
+          <p class="kit-cta-copy">Printable Schedule C deduction worksheets, a mileage and home-office log, and a 12-record audit file checklist for the 2026 return and 2027. <strong>Not yet released — join the waitlist to get notified before launch.</strong></p>
+          <button type="button" class="btn btn-primary kit-cta-btn" data-kit-open aria-expanded="false" aria-controls="kit-cta-panel">Join the waitlist — $14</button>
+          <p class="kit-cta-fine">Unofficial informational templates only — not legal, tax, or accounting advice.</p>
+          <div class="kit-cta-panel" id="kit-cta-panel" data-kit-panel hidden>
+            <p class="kit-cta-panel-title">Confirm your interest — no payment today</p>
+            <p class="kit-cta-panel-copy">Click below to add your name to the early-access list. We log your interest anonymously through our analytics; no email or payment is collected today, and an email signup will open before launch.</p>
+            <div class="kit-cta-panel-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-kit-confirm>Notify me at launch</button>
+              <button type="button" class="btn btn-secondary btn-sm" data-kit-cancel>Cancel</button>
+            </div>
+            <p class="kit-cta-msg" data-kit-msg role="status" aria-live="polite" hidden>Thanks! We recorded your interest (no email or payment required today).</p>
+          </div>
+        </section>
+
+        <h2 id="example">Worked example: $80,000 of profit, single, $12,000 of 2026 tax</h2>
+        <p>The calculator's default is a single filer with <strong>$80,000</strong> of expected 2027 Schedule C profit, no W-2 wages, no withholding, and <strong>$12,000</strong> of total tax on the 2026 return. The 2027 estimate is <strong>$16,591.47</strong>: $11,303.64 of self-employment tax and $5,287.83 of federal income tax.</p>
+        <p>The two safe-harbor tests give <strong>$14,932.32</strong> (90% of $16,591.47) and <strong>$12,000.00</strong> (100% of the 2026 tax). The required annual payment is the smaller one — $12,000.00 — so the minimum payment to avoid a penalty is <strong>$3,000.00 per quarter</strong>. Paying the full estimate instead would be $4,147.87 a quarter.</p>
+        <div class="table-wrap">
+          <table class="data-table" id="workedExampleTable">
+            <thead>
+              <tr><th scope="col">Line on the 1040-ES worksheet</th><th scope="col">Amount</th><th scope="col">How it is figured</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="Line on the 1040-ES worksheet">Net self-employment profit (Schedule C line 31)</td><td data-label="Amount">$80,000.00</td><td data-label="How it is figured">Expected 2027 profit after business expenses</td></tr>
+              <tr><td data-label="Line on the 1040-ES worksheet">Net earnings from self-employment (92.35%)</td><td data-label="Amount">$73,880.00</td><td data-label="How it is figured">$80,000 × 92.35% (Schedule SE line 4a)</td></tr>
+              <tr><td data-label="Line on the 1040-ES worksheet">Self-employment tax — Social Security (12.4%)</td><td data-label="Amount">$9,161.12</td><td data-label="How it is figured">12.4% × $73,880, below the $192,300 wage base</td></tr>
+              <tr><td data-label="Line on the 1040-ES worksheet">Self-employment tax — Medicare (2.9%)</td><td data-label="Amount">$2,142.52</td><td data-label="How it is figured">2.9% × $73,880, no wage limit</td></tr>
+              <tr><td data-label="Line on the 1040-ES worksheet">Self-employment tax total</td><td data-label="Amount">$11,303.64</td><td data-label="How it is figured">$9,161.12 + $2,142.52</td></tr>
+              <tr><td data-label="Line on the 1040-ES worksheet">Deduction for one-half of self-employment tax</td><td data-label="Amount">−$5,651.82</td><td data-label="How it is figured">50% × $11,303.64 (Schedule 1 line 15)</td></tr>
+              <tr><td data-label="Line on the 1040-ES worksheet">Adjusted gross income</td><td data-label="Amount">$74,348.18</td><td data-label="How it is figured">$80,000.00 − $5,651.82</td></tr>
+              <tr><td data-label="Line on the 1040-ES worksheet">Standard deduction (single, 2027)</td><td data-label="Amount">$16,600.00</td><td data-label="How it is figured">Rev. Proc. 2026-35</td></tr>
+              <tr><td data-label="Line on the 1040-ES worksheet">Taxable income before the QBI deduction</td><td data-label="Amount">$57,748.18</td><td data-label="How it is figured">$74,348.18 − $16,600.00</td></tr>
+              <tr><td data-label="Line on the 1040-ES worksheet">QBI deduction (20%)</td><td data-label="Amount">$11,549.64</td><td data-label="How it is figured">20% of QBI ($74,348.18) = $14,869.64, capped at 20% of $57,748.18 = $11,549.64</td></tr>
+              <tr><td data-label="Line on the 1040-ES worksheet">Taxable income</td><td data-label="Amount">$46,198.54</td><td data-label="How it is figured">$57,748.18 − $11,549.64</td></tr>
+              <tr><td data-label="Line on the 1040-ES worksheet">Federal income tax (single, 2027)</td><td data-label="Amount">$5,287.83</td><td data-label="How it is figured">$1,280.00 + 12% × ($46,198.54 − $12,800)</td></tr>
+              <tr><td data-label="Line on the 1040-ES worksheet">Additional Medicare Tax (0.9%)</td><td data-label="Amount">$0.00</td><td data-label="How it is figured">Net earnings below $200,000</td></tr>
+              <tr class="es-total-row"><td data-label="Line on the 1040-ES worksheet">Total 2027 estimated tax</td><td data-label="Amount"><strong>$16,591.47</strong></td><td data-label="How it is figured">$11,303.64 + $5,287.83</td></tr>
+              <tr><td data-label="Line on the 1040-ES worksheet">90% of 2027 estimated tax</td><td data-label="Amount">$14,932.32</td><td data-label="How it is figured">90% × $16,591.47</td></tr>
+              <tr><td data-label="Line on the 1040-ES worksheet">100% of 2026 total tax</td><td data-label="Amount">$12,000.00</td><td data-label="How it is figured">Form 1040 line 24 (2026 AGI $150,000 or less)</td></tr>
+              <tr class="es-total-row"><td data-label="Line on the 1040-ES worksheet">Required annual payment</td><td data-label="Amount"><strong>$12,000.00</strong></td><td data-label="How it is figured">Smaller of $14,932.32 and $12,000.00</td></tr>
+              <tr class="es-total-row"><td data-label="Line on the 1040-ES worksheet">Required quarterly payment</td><td data-label="Amount"><strong>$3,000.00</strong></td><td data-label="How it is figured">$12,000.00 ÷ 4 — Apr 15 · Jun 15 · Sep 15, 2027 · Jan 18, 2028</td></tr>
+              <tr><td data-label="Line on the 1040-ES worksheet">Full-estimate quarterly option</td><td data-label="Amount">$4,147.87</td><td data-label="How it is figured">$16,591.47 ÷ 4</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">Inputs: 2027, single, $80,000 Schedule C profit, $0 W-2 wages, $0 withheld, 2026 total tax $12,000, 2026 AGI of $150,000 or less, QBI deduction included. Matches the calculator defaults above.</p>
+
+        <figure style="margin:0 0 1.6em;padding:0">
+          <img src="/assets/charts/1040-es-safe-harbor-tests.png" alt="Chart: safe-harbor tests for the $80,000 example — 90% of 2027 tax $14,932.32, 100% of 2026 tax $12,000.00, 110% of 2026 tax $13,200.00; required annual payment is the smaller $12,000, or $3,000 per quarter; full 2027 estimate $16,591.47" width="1000" height="560" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--border)">
+          <figcaption class="small" style="margin-top:8px">The required annual payment is the smaller of 90% of your 2027 tax and 100% (or 110%) of your 2026 tax. Figures match the calculator defaults on this page.</figcaption>
+        </figure>
+
+        <h3 id="safe-harbor-scenarios">How the two safe-harbor tests play out in four cases</h3>
+        <p>The 2027 estimate stays $16,591.47 in these examples; only the 2026 tax and 2026 AGI change. When the prior-year test is the smaller number, paying it on time avoids the penalty but leaves the difference to pay with the 2027 return in April 2028.</p>
+        <div class="table-wrap">
+          <table class="data-table" id="safeHarborScenariosTable">
+            <thead>
+              <tr><th scope="col">2026 total tax</th><th scope="col">2026 AGI</th><th scope="col">Prior-year test</th><th scope="col">Required annual payment</th><th scope="col">Per quarter</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="2026 total tax">$12,000</td><td data-label="2026 AGI">$150,000 or less</td><td data-label="Prior-year test">$12,000.00 (100%)</td><td data-label="Required annual payment"><strong>$12,000.00</strong></td><td data-label="Per quarter"><strong>$3,000.00</strong></td></tr>
+              <tr><td data-label="2026 total tax">$12,000</td><td data-label="2026 AGI">Over $150,000</td><td data-label="Prior-year test">$13,200.00 (110%)</td><td data-label="Required annual payment"><strong>$13,200.00</strong></td><td data-label="Per quarter"><strong>$3,300.00</strong></td></tr>
+              <tr><td data-label="2026 total tax">$15,000</td><td data-label="2026 AGI">$150,000 or less</td><td data-label="Prior-year test">$15,000.00 (100%)</td><td data-label="Required annual payment"><strong>$14,932.32</strong></td><td data-label="Per quarter"><strong>$3,733.08</strong></td></tr>
+              <tr><td data-label="2026 total tax">$20,000</td><td data-label="2026 AGI">Over $150,000</td><td data-label="Prior-year test">$22,000.00 (110%)</td><td data-label="Required annual payment"><strong>$14,932.32</strong></td><td data-label="Per quarter"><strong>$3,733.08</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">All four rows use the same 2027 inputs (single, $80,000 Schedule C profit, $0 wages), so 90% of the 2027 tax is <strong>$14,932.32</strong> in every row. Prior-year test = 100% of 2026 tax, or 110% when 2026 AGI exceeded $150,000 (IRC §6654(d)(1)(C)).</p>
+
+        <h3 id="ladder">How the 2027 estimate grows with profit</h3>
+        <p>The table shows what a single filer with no W-2 income would owe at different profit levels, using the 2027 brackets, the 2027 standard deduction, and the QBI deduction. The 90% column is the current-year safe-harbor test on its own; your actual required payment is the smaller of that and your prior-year test.</p>
+        <div class="table-wrap">
+          <table class="data-table" id="ladderTable">
+            <thead>
+              <tr><th scope="col">Schedule C profit</th><th scope="col">Self-employment tax</th><th scope="col">Federal income tax</th><th scope="col">Total 2027 tax</th><th scope="col">90% safe-harbor test</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="Schedule C profit"><strong>$30,000.00</strong></td><td data-label="Self-employment tax">$4,238.86</td><td data-label="Federal income tax">$902.45</td><td data-label="Total 2027 tax"><strong>$5,141.31</strong></td><td data-label="90% safe-harbor test">$4,627.18</td></tr>
+              <tr><td data-label="Schedule C profit"><strong>$50,000.00</strong></td><td data-label="Self-employment tax">$7,064.77</td><td data-label="Federal income tax">$2,611.29</td><td data-label="Total 2027 tax"><strong>$9,676.07</strong></td><td data-label="90% safe-harbor test">$8,708.46</td></tr>
+              <tr><td data-label="Schedule C profit"><strong>$80,000.00</strong></td><td data-label="Self-employment tax">$11,303.64</td><td data-label="Federal income tax">$5,287.83</td><td data-label="Total 2027 tax"><strong>$16,591.47</strong></td><td data-label="90% safe-harbor test">$14,932.32</td></tr>
+              <tr><td data-label="Schedule C profit"><strong>$120,000.00</strong></td><td data-label="Self-employment tax">$16,955.46</td><td data-label="Federal income tax">$11,247.82</td><td data-label="Total 2027 tax"><strong>$28,203.28</strong></td><td data-label="90% safe-harbor test">$25,382.95</td></tr>
+              <tr><td data-label="Schedule C profit"><strong>$200,000.00</strong></td><td data-label="Self-employment tax">$28,259.10</td><td data-label="Federal income tax">$24,858.93</td><td data-label="Total 2027 tax"><strong>$53,118.03</strong></td><td data-label="90% safe-harbor test">$47,806.22</td></tr>
+              <tr><td data-label="Schedule C profit"><strong>$300,000.00</strong></td><td data-label="Self-employment tax">$31,879.65</td><td data-label="Federal income tax">$44,162.80</td><td data-label="Total 2027 tax"><strong>$76,735.90</strong></td><td data-label="90% safe-harbor test">$69,062.31</td></tr>
+              <tr><td data-label="Schedule C profit"><strong>$500,000.00</strong></td><td data-label="Self-employment tax">$37,235.95</td><td data-label="Federal income tax">$97,895.47</td><td data-label="Total 2027 tax"><strong>$137,487.17</strong></td><td data-label="90% safe-harbor test">$123,738.45</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">Single, no W-2 wages, standard deduction $16,600, QBI deduction included, no credits or other income. From about $208,000 of profit the 12.4% Social Security part of self-employment tax is capped at $23,845.20 (12.4% of $192,300), and the 0.9% Additional Medicare Tax begins above $200,000 of net earnings. The 90% test per quarter is one quarter of the last column: $1,156.79 at $30,000, $2,177.11 at $50,000, $3,733.08 at $80,000, $6,345.74 at $120,000, $11,951.56 at $200,000, $17,265.58 at $300,000, and $30,934.61 at $500,000. Figures generated from the same model as the calculator above.</p>
+
+        <h2 id="pay">How to pay 2027 estimated tax</h2>
+        <p>The IRS's bank-account payment options are free and let you schedule payments months ahead. The one that changed recently is EFTPS: the IRS stopped accepting payments from individual taxpayers through EFTPS on <strong>November 12, 2026</strong>. EFTPS remains available for businesses, but individuals should use their Online Account or IRS Direct Pay.</p>
+        <div class="table-wrap">
+          <table class="data-table" id="payMethodsTable">
+            <thead>
+              <tr><th scope="col">Method</th><th scope="col">Cost</th><th scope="col">What to know</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="Method"><strong>IRS Online Account</strong></td><td data-label="Cost">Free</td><td data-label="What to know">Schedule payments up to 365 days ahead from a bank account, view up to five years of payment history, and see pending payments. Also offers a guest payment by debit or credit card. Best if you want one place to check every estimated payment.</td></tr>
+              <tr><td data-label="Method"><strong>IRS Direct Pay</strong></td><td data-label="Cost">Free</td><td data-label="What to know">No sign-in; verify your identity with details from a past return. Choose <strong>Form 1040-ES</strong> and <strong>tax year 2027</strong>. Schedule up to 365 days ahead. Up to five payments per 24 hours, payments must be under $10 million, and you can change or cancel up to two business days before the payment date.</td></tr>
+              <tr><td data-label="Method"><strong>EFTPS</strong></td><td data-label="Cost">Free</td><td data-label="What to know">Businesses only for payments — the IRS ended individual EFTPS payments on November 12, 2026. Existing individual accounts can still cancel a scheduled payment.</td></tr>
+              <tr><td data-label="Method"><strong>Check or money order with the Form 1040-ES voucher</strong></td><td data-label="Cost">Postage</td><td data-label="What to know">Make it payable to "United States Treasury," write your SSN and "2027 Form 1040-ES" on it, and mail it with the voucher. The U.S. postmark counts — the date USPS processes the envelope, not the day you drop it in a mailbox. Do not send cash. Use the 2027 voucher once the IRS posts the 2027 package.</td></tr>
+              <tr><td data-label="Method"><strong>Debit or credit card through an IRS payment processor</strong></td><td data-label="Cost">Processor fee</td><td data-label="What to know">Available through your Online Account's guest payment or IRS.gov/payments. The third-party processor sets and keeps the convenience fee.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">Sources: IRS <a href="https://www.irs.gov/payments/online-account-for-individuals" rel="noopener">Online account for individuals</a> (updated December 2, 2026); <a href="https://www.irs.gov/payments/direct-pay-with-bank-account" rel="noopener">Direct Pay with bank account</a> (updated November 18, 2026) and <a href="https://www.irs.gov/payments/direct-pay-help" rel="noopener">Direct Pay help</a>; <a href="https://www.irs.gov/payments/eftps-the-electronic-federal-tax-payment-system" rel="noopener">EFTPS</a> (updated December 18, 2026); 2026 Form 1040-ES; IRS <a href="https://www.irs.gov/payments" rel="noopener">Payments</a>.</p>
+        <ul>
+          <li><strong>Pick tax year 2027 for 2027 payments.</strong> A payment made in January 2027 for the 2026 fourth installment must be assigned to tax year 2026. Check the tax year field before you submit — a payment applied to the wrong year does not count toward the right one until it is corrected.</li>
+          <li><strong>Keep the confirmation number.</strong> Direct Pay and your Online Account give you one for every payment; it is your proof if a payment is questioned.</li>
+          <li><strong>Paying early is allowed.</strong> You can pay all of your 2027 estimated tax by April 15, 2027, or make more than four payments, as long as the total paid by each due date is at least the required installment.</li>
+        </ul>
+
+        <h2 id="penalty">What happens if you underpay: the Form 2210 penalty</h2>
+        <p>If you miss a required installment, the IRS adds a penalty under <a href="https://uscode.house.gov/us/usc/t26/s6654/" rel="noopener">IRC §6654</a>. It is charged per installment, for the number of days the payment is late, at the underpayment rate the IRS sets each quarter and compounds daily. For the first quarter of 2027 the underpayment rate is <strong>8% a year</strong> (<a href="https://www.irs.gov/newsroom/interest-rates-increase-for-the-first-quarter-of-2027" rel="noopener">IR-2026-144</a>, Rev. Rul. 2026-25); the rate can change each quarter.</p>
+        <p>The underpayment period for each installment runs from its due date to whichever comes first: the date you pay, or April 15 of the following year (April 15, 2028 for 2027 installments). Payments are credited to the oldest unpaid installment first, so a late payment catches up the earliest shortfall before it counts against a later one.</p>
+        <ul>
+          <li><strong>The penalty can apply even if you are due a refund.</strong> It depends on when you paid each installment, not on the final balance on your return.</li>
+          <li><strong>It is figured on Form 2210.</strong> The IRS can compute it for you, or you can file <a href="https://www.irs.gov/forms-pubs/about-form-2210" rel="noopener">Form 2210</a> to show when each payment was made or to use the annualized income method (Schedule AI).</li>
+          <li><strong>Waiver is possible.</strong> The IRS can waive the penalty after a casualty, disaster or other unusual circumstance, or if you retired at age 62 or older or became disabled in 2027 or 2026 and the underpayment was due to reasonable cause (IRC §6654(e)(3)).</li>
+          <li><strong>Meeting the safe harbor avoids the penalty entirely</strong> — the smaller of 90% of your 2027 tax and 100% or 110% of your 2026 tax, paid on time through withholding and estimates.</li>
+        </ul>
+        <p class="table-note">Sources: IRC §6654(a)–(b), (e) and §6621; <a href="https://www.irs.gov/payments/quarterly-interest-rates" rel="noopener">IRS Quarterly interest rates</a>; Rev. Rul. 2026-25; <a href="https://www.irs.gov/payments/underpayment-of-estimated-tax-by-individuals-penalty" rel="noopener">Underpayment of estimated tax by individuals penalty</a>; Instructions for Form 2210.</p>
+
+        <h2 id="annualized">Uneven income? Use the annualized income installment method</h2>
+        <p>If most of your 2027 income arrives late in the year — a seasonal business, a large Q4 contract, or a year with no income until the fall — the regular four-equal-payments rule can demand tax before you have the cash. The annualized income installment method recalculates each installment on the income you have actually earned so far, using these cumulative percentages of the year's tax: <strong>22.5%</strong> by the first due date, <strong>45%</strong> by the second, <strong>67.5%</strong> by the third, and <strong>90%</strong> by the fourth.</p>
+        <p>To use it, complete Schedule AI (Form 2210) and file it with your 2027 return, even if no penalty is owed. Any reduction in an early installment is recaptured in the later ones (IRC §6654(d)(2)).</p>
+        <p>A simpler fix for people with a W-2 job: increase the withholding on your W-4. Withholding is treated as paid evenly across all four due dates (IRC §6654(g)(1)), so extra withholding taken from a December paycheck can erase an underpayment from April, while an estimated tax payment made in December is credited only on the day you pay it.</p>
+
+        <h2 id="midyear">If your income changes during 2027</h2>
+        <p>You can re-run the Form 1040-ES worksheet at any time and change the rest of your payments. An amended estimate does not erase an underpayment that already happened in an earlier period, but it stops the shortfall from growing and makes the next installment right.</p>
+        <ul>
+          <li><strong>Recheck after Q2 (June 15) and Q3 (September 15).</strong> If profit is running well ahead of plan, raise the remaining payments or increase W-4 withholding.</li>
+          <li><strong>If you overpaid, do not wait for a refund.</strong> You can reduce the next installment by the overpayment, or apply the 2027 overpayment to 2028 on your return.</li>
+          <li><strong>Pay what you can by the due date.</strong> A partial payment reduces the underpayment the penalty is figured on, even if the full installment is out of reach.</li>
+        </ul>
+
+        <h2 id="checklist">2027 estimated tax setup checklist</h2>
+        <ol>
+          <li><strong>Pull your 2026 return.</strong> Note line 24 (total tax) and line 11 (adjusted gross income) — together they set your prior-year safe harbor: 100% of line 24, or 110% if line 11 was over $150,000 ($75,000 married filing separately).</li>
+          <li><strong>Project your 2027 profit.</strong> Use Schedule C line 31 (profit after expenses) and any 2027 W-2 wages, then run the <a href="#calculator">calculator</a> above.</li>
+          <li><strong>Compare the two tests.</strong> The required annual payment is the smaller of 90% of your 2027 tax and 100% or 110% of your 2026 tax.</li>
+          <li><strong>Subtract your 2027 withholding</strong> and decide whether to cover the rest with estimates or extra W-4 withholding.</li>
+          <li><strong>Calendar the dates:</strong> January 15, 2027 (2026 Q4), April 15, 2027 (2026 return + 2027 Q1), June 15, 2027, September 15, 2027, and January 18, 2028.</li>
+          <li><strong>Set up payment.</strong> Open an IRS Online Account or use Direct Pay; both let you schedule up to 365 days ahead. Choose Form 1040-ES and the right tax year.</li>
+          <li><strong>If you mail a check,</strong> use the 2027 Form 1040-ES voucher once posted, write your SSN and "2027 Form 1040-ES" on the payment, and mail it early enough for the USPS processing postmark.</li>
+          <li><strong>Recheck in June and September.</strong> Adjust the remaining installments if your 2027 income is not tracking your estimate; use Schedule AI if your income is seasonal.</li>
+          <li><strong>Keep every confirmation number</strong> and reconcile your payments with your Online Account before you file the 2027 return.</li>
+        </ol>
+
+        <h2 id="faq">Frequently asked questions</h2>
+        <div class="faq">
+          <details>
+            <summary>When are the 2027 estimated tax payments due?</summary>
+            <p>For calendar-year filers, the four 2027 Form 1040-ES installments are due Thursday, April 15, 2027; Tuesday, June 15, 2027; Wednesday, September 15, 2027; and Tuesday, January 18, 2028. The fourth date moves from January 15 because January 15, 2028 is a Saturday and Monday, January 17 is Martin Luther King Jr. Day (IRC §7503). The January 18, 2028 installment can be skipped if you file your 2027 return and pay the balance in full by January 31, 2028 (IRC §6654(h)).</p>
+          </details>
+          <details>
+            <summary>How much do I need to pay each quarter in 2027?</summary>
+            <p>The required annual payment is the smaller of 90% of the tax shown on your 2027 return and 100% of the tax on your 2026 return (110% if your 2026 adjusted gross income was over $150,000, or over $75,000 if married filing separately). Subtract your 2027 withholding and divide the rest by four. For example, $80,000 of Schedule C profit for a single filer with $12,000 of 2026 tax gives a $16,591.47 estimate, a $12,000.00 safe-harbor payment, and $3,000.00 per quarter. If your 2027 tax after withholding is under $1,000, no payments are required (IRC §6654(e)(1)).</p>
+          </details>
+          <details>
+            <summary>What is the 110% safe harbor rule for 2027?</summary>
+            <p>If your 2026 adjusted gross income was more than $150,000 — $75,000 if you will file as married filing separately for 2027 — the prior-year safe harbor is 110% of your 2026 tax instead of 100%. The $150,000 and $75,000 thresholds are set by statute and are not adjusted for inflation. With $12,000 of 2026 tax and 2026 AGI over $150,000, the prior-year test becomes $13,200.00, so the required annual payment is the smaller of $13,200.00 and 90% of your 2027 tax. Farmers and fishermen are exempt from the 110% rule.</p>
+          </details>
+          <details>
+            <summary>Is the 2027 Form 1040-ES available yet?</summary>
+            <p>No. As of January 2, 2027, the IRS's current revision is the 2026 Form 1040-ES, dated February 12, 2026, and the 2027 package has not been posted on IRS.gov. The 2027 numbers you need are already official: tax brackets, the standard deduction, and QBI thresholds in Rev. Proc. 2026-35, and the $192,300 Social Security wage base from the SSA. The IRS already lists the four 2027 Form 1040-ES quarters as due April 15, June 15, and September 15, 2027, and January 18, 2028. Use the calculator on this page until the 2027 form is posted, and check IRS.gov/Form1040ES before mailing a voucher.</p>
+          </details>
+          <details>
+            <summary>What are the 2027 tax brackets and standard deduction?</summary>
+            <p>For 2027 the standard deduction is $16,600 for single and married filing separately, $33,200 for married filing jointly, and $24,925 for head of household. The single brackets are 10% up to $12,800, 12% to $52,025, 22% to $109,125, 24% to $208,325, 32% to $264,550, 35% to $661,375, and 37% above. For married filing jointly the 10% bracket ends at $25,600 and the 37% bracket starts above $793,650. All amounts come from Rev. Proc. 2026-35.</p>
+          </details>
+          <details>
+            <summary>How is self-employment tax calculated for 2027?</summary>
+            <p>Multiply your net profit (Schedule C line 31) by 92.35%. If that is $400 or more, the Social Security part is 12.4% of the smaller of that amount or $192,300 minus any W-2 Social Security wages you had, and the Medicare part is 2.9% of the full 92.35% amount with no cap. Half of the total is deductible when you figure adjusted gross income. On $80,000 of profit, the net earnings are $73,880.00 and the self-employment tax is $11,303.64: $9,161.12 Social Security plus $2,142.52 Medicare.</p>
+          </details>
+          <details>
+            <summary>What is the Additional Medicare Tax threshold for 2027?</summary>
+            <p>The 0.9% Additional Medicare Tax applies to W-2 Medicare wages plus self-employment earnings above $200,000 for single and head of household filers, $250,000 for married filing jointly, and $125,000 for married filing separately. Employers withhold the 0.9% on wages above $200,000 regardless of filing status, and the tax is reconciled on Form 8959. On $300,000 of Schedule C profit with no wages, net earnings of $277,050.00 trigger $693.45 of Additional Medicare Tax.</p>
+          </details>
+          <details>
+            <summary>What happens if I miss a quarterly estimated tax deadline?</summary>
+            <p>The IRS charges an underpayment penalty under IRC §6654 for each installment that is late or too small, figured from its due date until the date you pay or April 15 of the following year. The rate is the federal short-term rate plus 3 percentage points, compounded daily and set each quarter; for the first quarter of 2027 it is 8% a year (Rev. Rul. 2026-25). The penalty applies even if you are due a refund, and it can be waived after a disaster or unusual circumstance or for taxpayers who retired at 62 or older or became disabled with reasonable cause.</p>
+          </details>
+          <details>
+            <summary>Can I skip the January 18, 2028 payment?</summary>
+            <p>Yes, if you file your 2027 Form 1040 or 1040-SR and pay the entire balance due by Monday, January 31, 2028. IRC §6654(h) waives the penalty on the fourth installment in that case. The exception does not apply to the April 15, June 15, or September 15, 2027 payments. The same rule let you skip the January 15, 2027 payment for 2026 by filing and paying by February 1, 2027.</p>
+          </details>
+          <details>
+            <summary>How do I pay 2027 estimated taxes online?</summary>
+            <p>Use your IRS Online Account or IRS Direct Pay, both free. In Direct Pay, choose Form 1040-ES and tax year 2027; you can schedule a payment up to 365 days ahead, make up to five payments in 24 hours, and cancel or change a payment up to two business days before the payment date. EFTPS no longer accepts payments from individuals — that ended November 12, 2026 — and remains for businesses. You can also mail the Form 1040-ES voucher with a check or money order, or pay by debit or credit card through an IRS payment processor for a fee.</p>
+          </details>
+          <details>
+            <summary>Do I still need to pay estimated tax if I have a W-2 job with withholding?</summary>
+            <p>Only if your withholding and refundable credits will not cover the required annual payment and you expect to owe $1,000 or more. If your salary withholding is close but not enough, you can ask your employer to withhold an extra amount on Form W-4 instead of making quarterly payments. Withholding counts as paid evenly across all four due dates (IRC §6654(g)), so increasing W-4 withholding late in the year can cure an earlier shortfall.</p>
+          </details>
+          <details>
+            <summary>What if my income is uneven during 2027?</summary>
+            <p>Use the annualized income installment method and file Form 2210 with Schedule AI. It computes each installment on the income you actually earned by that date, using 22.5%, 45%, 67.5%, and 90% of the annualized tax for the first through fourth installments (IRC §6654(d)(2)). Any reduction in an early installment is added back to later ones. A second option for people with a W-2 job is to raise withholding through Form W-4, because withholding is treated as paid evenly through the year.</p>
+          </details>
+        </div>
+
+        <h2 id="sources">Sources</h2>
+        <div class="sources">
+          <ol>
+            <li><a href="https://www.irs.gov/forms-pubs/about-form-1040-es" rel="noopener">IRS — About Form 1040-ES, Estimated Tax for Individuals</a> — current revision page, last reviewed December 9, 2026; links the 2026 Form 1040-ES PDF; no 2027 package posted as of January 2, 2027</li>
+            <li><a href="https://www.irs.gov/pub/irs-pdf/f1040es.pdf" rel="noopener">IRS — Form 1040-ES (2026), Estimated Tax for Individuals</a> — current IRS revision dated February 12, 2026; who must pay, 90%/100%/110% rules, payment due dates, 2026 Estimated Tax Worksheet and Self-Employment Tax and Deduction Worksheet, $1,000 rule, $400 net-earnings rule, postmark rule</li>
+            <li><a href="https://www.irs.gov/payments/electronic-funds-withdrawal-for-individuals" rel="noopener">IRS — Electronic Funds Withdrawal for individuals</a> — lists 2027 Form 1040-ES quarters due April 15, 2027, June 15, 2027, September 15, 2027 and January 18, 2028 (updated December 15, 2026)</li>
+            <li><a href="https://www.irs.gov/publications/p509" rel="noopener">IRS — Publication 509 (2027), Tax Calendars</a> — January 15, 2027 final 2026 installment (skip by filing and paying by February 1, 2027); April 15, June 15 and September 15, 2027 estimated tax dates; 2027 legal holidays</li>
+            <li><a href="https://www.irs.gov/publications/p505" rel="noopener">IRS — Publication 505 (2026), Tax Withholding and Estimated Tax</a> — chapter 2: required annual payment, higher income taxpayers (110%), annualized income installment method, amended estimated tax, how to pay</li>
+            <li><a href="https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes" rel="noopener">IRS — Estimated taxes</a> — who must pay, due dates, weekend and holiday rule, penalty, waiver conditions (updated November 23, 2026)</li>
+            <li><a href="https://www.irs.gov/faqs/estimated-tax/individuals/individuals" rel="noopener">IRS — Estimated tax FAQs: Individuals</a> — general rule, 90%/100%/110%, $1,000 threshold, special rules</li>
+            <li><a href="https://www.irs.gov/payments/underpayment-of-estimated-tax-by-individuals-penalty" rel="noopener">IRS — Underpayment of estimated tax by individuals penalty</a> — safe-harbor percentages and AGI threshold</li>
+            <li><a href="https://www.irs.gov/forms-pubs/about-form-2210" rel="noopener">IRS — About Form 2210, Underpayment of Estimated Tax by Individuals, Estates and Trusts</a> — purpose and current revision</li>
+            <li><a href="https://www.irs.gov/instructions/i2210" rel="noopener">IRS — Instructions for Form 2210</a> — penalty computation, Schedule AI annualized income installment method, waiver</li>
+            <li><a href="https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts" rel="noopener">IRS — IR-2026-133: IRS releases tax inflation adjustments for tax year 2027 (November 5, 2026)</a> — standard deduction $16,600 / $33,200 / $24,925 and 2027 marginal rate thresholds</li>
+            <li><a href="https://www.irs.gov/pub/irs-drop/rp-26-35.pdf" rel="noopener">IRS — Rev. Proc. 2026-35: 2027 inflation-adjusted items</a> — §3.01 tax rate tables (single, joint, head of household, separate), §3.15 standard deduction, §3.28 QBI threshold amounts ($208,300 / $416,600 / $208,325) and phase-in ranges</li>
+            <li><a href="https://www.irs.gov/newsroom/interest-rates-increase-for-the-first-quarter-of-2027" rel="noopener">IRS — IR-2026-144: Interest rates increase for the first quarter of 2027 (November 24, 2026)</a> — 8% underpayment rate for individuals for the quarter beginning January 1, 2027, compounded daily</li>
+            <li><a href="https://www.irs.gov/pub/irs-drop/rr-26-25.pdf" rel="noopener">IRS — Rev. Rul. 2026-25: interest rates for the first quarter of 2027</a> — §6621 underpayment rate of 8%; applies to §6654 estimated tax underpayments</li>
+            <li><a href="https://www.irs.gov/payments/quarterly-interest-rates" rel="noopener">IRS — Quarterly interest rates</a> — 2027 first-quarter underpayment rate 8%; federal short-term rate plus 3 percentage points (updated December 15, 2026)</li>
+            <li><a href="https://www.ssa.gov/news/en/cola/factsheets/2027.html" rel="noopener">SSA — 2027 Cost-of-Living Adjustment (COLA) Fact Sheet</a> — 2027 Social Security wage base $192,300 (2026: $184,500); self-employed tax rate 15.30%; additional 0.9% Medicare above $200,000 / $250,000</li>
+            <li><a href="https://www.federalregister.gov/documents/full_text/html/2026/10/26/2026-21796.html" rel="noopener">Social Security Administration — 2027 OASDI contribution and benefit base notice (Federal Register, October 26, 2026)</a> — $192,300 for 2027 self-employment income</li>
+            <li><a href="https://www.irs.gov/pub/irs-pdf/f1040sse.pdf" rel="noopener">IRS — Schedule SE (Form 1040) 2026</a> — 92.35% net earnings, $400 threshold, 12.4% Social Security up to the wage base minus W-2 wages, 2.9% Medicare, half-SE-tax deduction</li>
+            <li><a href="https://www.irs.gov/taxtopics/tc554" rel="noopener">IRS — Topic no. 554, Self-employment tax</a> — who owes SE tax, 15.3% rate, Additional Medicare threshold</li>
+            <li><a href="https://www.irs.gov/taxtopics/tc560" rel="noopener">IRS — Topic no. 560, Additional Medicare tax</a> — 0.9% threshold amounts $250,000 joint / $125,000 separate / $200,000 other; wages combined with self-employment income</li>
+            <li><a href="https://www.irs.gov/instructions/i8959" rel="noopener">IRS — Instructions for Form 8959 (2026), Additional Medicare Tax</a> — threshold chart; self-employment income from Schedule SE line 6; employer withholding above $200,000</li>
+            <li><a href="https://uscode.house.gov/us/usc/t26/s6654/" rel="noopener">26 U.S.C. §6654 — Failure by individual to pay estimated income tax</a> — required installments and due dates, 90%/100% safe harbor, 110% rule for AGI over $150,000 ($75,000 separate), $1,000 and no-prior-liability exceptions, waiver, January 31 rule, farmers and fishermen, withholding treated as paid ratably</li>
+            <li><a href="https://uscode.house.gov/us/usc/t26/s7503/" rel="noopener">26 U.S.C. §7503 — Time for performance of acts where the last day falls on Saturday, Sunday, or legal holiday</a> — next-business-day rule</li>
+            <li><a href="https://www.irs.gov/payments/online-account-for-individuals" rel="noopener">IRS — Online account for individuals</a> — schedule payments up to 365 days ahead, five years of payment history, guest payment by debit or credit card (updated December 2, 2026)</li>
+            <li><a href="https://www.irs.gov/payments/direct-pay-with-bank-account" rel="noopener">IRS — Direct Pay with bank account</a> and <a href="https://www.irs.gov/payments/direct-pay-help" rel="noopener">Direct Pay help</a> — free, no sign-in, Form 1040-ES estimated tax, schedule 365 days ahead, five payments per 24 hours, $10 million cap, cancel two business days ahead</li>
+            <li><a href="https://www.irs.gov/payments/eftps-the-electronic-federal-tax-payment-system" rel="noopener">IRS — EFTPS: The Electronic Federal Tax Payment System</a> — individuals can no longer make payments through EFTPS as of November 12, 2026 (updated December 18, 2026)</li>
+            <li><a href="https://www.irs.gov/payments" rel="noopener">IRS — Payments</a> — all payment options, including debit and credit card processors</li>
+            <li><a href="https://www.irs.gov/individuals/tax-withholding-estimator" rel="noopener">IRS — Tax Withholding Estimator</a> — check whether your W-2 withholding is enough and generate a new Form W-4</li>
+          </ol>
+        </div>
+
+        <div class="disclaimer-box"><strong>Not legal, tax, or accounting advice.</strong> This guide is general information for US readers and does not cover every situation. Tax brackets, thresholds, interest rates, and payment rules change, and the IRS had not yet posted the 2027 Form 1040-ES when this page was updated on January 2, 2027. The 2027 figures come from Rev. Proc. 2026-35, the SSA 2027 COLA fact sheet, Rev. Rul. 2026-25, and the Internal Revenue Code. Confirm current amounts with the IRS and talk with a licensed tax professional before acting if your situation is complex.</div>
+
+        <!-- Reserved ad slot: hidden until AdSense approval. Add the ad unit, then remove hidden. -->
+        <div class="ad-slot" data-ad-slot="bottom" hidden aria-hidden="true"></div>
+      </div>
+
+      <aside class="article-side" aria-label="Page navigation and tools">
+        <div class="side-card">
+          <h2>On this page</h2>
+          <ul class="toc">
+            <li><a href="#deadlines">2027 due dates</a></li>
+            <li><a href="#january-15">January 15, 2027 is for 2026</a></li>
+            <li><a href="#who-pays">Who has to pay</a></li>
+            <li><a href="#how-much">What the 1040-ES includes</a></li>
+            <li><a href="#key-numbers">2027 key numbers</a></li>
+            <li><a href="#brackets">2027 tax brackets</a></li>
+            <li><a href="#calculator">1040-ES calculator</a></li>
+            <li><a href="#example">Worked example</a></li>
+            <li><a href="#ladder">Estimate by profit level</a></li>
+            <li><a href="#pay">How to pay</a></li>
+            <li><a href="#penalty">Underpayment penalty</a></li>
+            <li><a href="#annualized">Annualized income method</a></li>
+            <li><a href="#midyear">Midyear changes</a></li>
+            <li><a href="#checklist">Setup checklist</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#sources">Sources</a></li>
+          </ul>
+        </div>
+        <div class="side-card">
+          <h2>Related tools</h2>
+          <p class="small">Check the 2026 year-end deadlines or lower the profit your estimate is based on.</p>
+          <a class="btn btn-primary btn-sm" href="/guides/2026-year-end-tax-checklist-january-2027-deadlines.html">2026 year-end tax checklist</a>
+          <p class="small" style="margin-top:14px"><a href="/guides/schedule-c-deduction-checklist-calculator.html">Schedule C deduction checklist &amp; calculator</a><br><a href="/calculators/contractor-tax-calc.html">1099 contractor tax calculator</a><br><a href="/guides/1099-vs-w2-tax-guide.html">1099 vs. W-2 tax guide</a><br><a href="/guides/best-tax-software-1099-freelancers-2027.html">1099 tax software prices (2027)</a><br><a href="/guides/">All legal &amp; tax guides</a><br><a href="/calculators/">All calculators</a></p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="footer-lockup"><svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><defs><linearGradient id="ftr-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16345f"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs><rect width="48" height="48" rx="11" fill="url(#ftr-bg)"/><path d="M13.5 9.5h13.2l7.3 7.3v19.2a2.5 2.5 0 0 1-2.5 2.5h-18a2.5 2.5 0 0 1-2.5-2.5V12a2.5 2.5 0 0 1 2.5-2.5Z" fill="#ffffff"/><path d="M26.7 9.5v7.3h7.3" fill="#c7d7f5"/><path d="M16.5 22.5h12.5M16.5 27.2h8.5" stroke="#1e40af" stroke-width="2.3" stroke-linecap="round"/><circle cx="32.5" cy="33.5" r="7" fill="#1d4ed8" stroke="#ffffff" stroke-width="2"/><path d="M29.4 33.6l2.1 2.1 4-4.4" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>US Forms Desk</span></span>
+      <p>Free US state forms, calculators, and plain-English guides for freelancers, renters, and small businesses.</p>
+    </div>
+    <div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="/calculators/">Calculators</a>
+        <a href="/forms/">State Forms</a>
+        <a href="/saas/">SaaS Reviews</a>
+        <a href="/guides/">Legal &amp; Tax Guides</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/sitemap.xml">Sitemap</a>
+      </nav>
+      <p class="footer-contact">Questions or corrections: <a href="mailto:effective0209@gmail.com">effective0209@gmail.com</a></p>
+    </div>
+    <p class="footer-disclosure"><strong>Disclosure:</strong> Some links on this site may be affiliate links. We may earn a commission at no extra cost to you. Not legal, tax, or accounting advice. See our <a href="/privacy.html" style="color:#dbe6ff">Privacy Policy</a>.</p>
+    <p class="footer-disclaimer">Information on US Forms Desk is for general education only and is not legal, tax, accounting, or financial advice. Laws, tax rates, and dollar thresholds change; verify current figures with the IRS, your state agency, or a licensed professional before acting. <strong>Not legal or tax advice.</strong></p>
+    <div class="footer-bottom">
+      <span>© 2026 US Forms Desk. All rights reserved.</span>
+      <span>Made for US readers · USD · Updated January 2027</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var STD = { single: 16600, mfj: 33200, mfs: 16600, hoh: 24925 };
+  var ADMT_T = { single: 200000, mfj: 250000, mfs: 125000, hoh: 200000 };
+  var QBI_T = { single: 208300, mfj: 416600, mfs: 208325, hoh: 208300 };
+  var QBI_R = { single: 75000, mfj: 150000, mfs: 75000, hoh: 75000 };
+  var STATUS_NAME = { single: 'Single', mfj: 'Married filing jointly', mfs: 'Married filing separately', hoh: 'Head of household' };
+  // 2027 tax rate schedules — Rev. Proc. 2026-35 section 3.01: [upper bound, rate, tax at lower bound]
+  var BR = {
+    single: [[12800, 0.10, 0], [52025, 0.12, 1280], [109125, 0.22, 5987], [208325, 0.24, 18549], [264550, 0.32, 42357], [661375, 0.35, 60349], [Infinity, 0.37, 199237.75]],
+    mfj: [[25600, 0.10, 0], [104050, 0.12, 2560], [218250, 0.22, 11974], [416650, 0.24, 37098], [529100, 0.32, 84714], [793650, 0.35, 120698], [Infinity, 0.37, 213290.50]],
+    mfs: [[12800, 0.10, 0], [52025, 0.12, 1280], [109125, 0.22, 5987], [208325, 0.24, 18549], [264550, 0.32, 42357], [396825, 0.35, 60349], [Infinity, 0.37, 106645.25]],
+    hoh: [[18250, 0.10, 0], [69650, 0.12, 1825], [109100, 0.22, 7993], [208300, 0.24, 16672], [264550, 0.32, 40480], [661350, 0.35, 58480], [Infinity, 0.37, 197360]]
+  };
+  var SS_BASE = 192300, FACTOR = 0.9235, OASDI = 0.124, MEDICARE = 0.029, ADMT_RATE = 0.009;
+  var SE_MIN = 400, SAFE_90 = 0.90, SMALL = 1000, CAP = 1000000000;
+  var USD = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+  function el(id) { return document.getElementById(id); }
+  function money(n) { return USD.format(Math.abs(n) < 0.005 ? 0 : n); }
+  function max0(x) { return x > 0 ? x : 0; }
+
+  function readAmount(id, label, warnings) {
+    var node = el(id);
+    var raw = String(node.value).trim();
+    if (raw === '') return 0;
+    var x = parseFloat(raw);
+    if (!isFinite(x)) { warnings.push(label + ' is not a number; treated as $0.'); return 0; }
+    if (x < 0) { warnings.push(label + ' cannot be negative; treated as $0.'); return 0; }
+    if (x > CAP) { warnings.push(label + ' is capped at ' + money(CAP) + ' for this estimate.'); return CAP; }
+    return x;
+  }
+
+  function bracketTax(status, taxable) {
+    var rows = BR[status] || BR.single;
+    var prev = 0;
+    for (var i = 0; i < rows.length; i++) {
+      var upper = rows[i][0], rate = rows[i][1], base = rows[i][2];
+      if (taxable <= upper) return base + rate * (taxable - prev);
+      prev = upper;
+    }
+    return 0;
+  }
+
+  function compute() {
+    var warnings = [];
+    var status = el('esStatus').value;
+    if (!STD[status]) status = 'single';
+    var net = readAmount('esProfit', 'Net self-employment profit', warnings);
+    var wages = readAmount('esWages', 'W-2 wages', warnings);
+    var withheld = readAmount('esWithheld', 'Federal income tax withheld', warnings);
+    var priorTax = readAmount('esPriorTax', '2026 total tax', warnings);
+    var priorHigh = el('esPriorHigh').value === 'yes';
+    var includeQbi = !!el('esQbi').checked;
+
+    var seBaseRaw = net * FACTOR;
+    var seEarnings = seBaseRaw >= SE_MIN ? seBaseRaw : 0;
+    var ssRemaining = max0(SS_BASE - Math.min(wages, SS_BASE));
+    var seSs = OASDI * Math.min(seEarnings, ssRemaining);
+    var seMedicare = MEDICARE * seEarnings;
+    var seTax = seSs + seMedicare;
+    var seDeduction = 0.5 * seTax;
+
+    var agi = net + wages - seDeduction;
+    var std = STD[status];
+    var taxableBeforeQbi = max0(agi - std);
+    var qbiBase = max0(net - seDeduction);
+    var qbiRaw = Math.min(0.20 * qbiBase, 0.20 * taxableBeforeQbi);
+    var qbiDeduction = includeQbi ? qbiRaw : 0;
+    var taxable = max0(taxableBeforeQbi - qbiDeduction);
+    var incomeTax = bracketTax(status, taxable);
+    var admt = ADMT_RATE * max0(wages + seEarnings - ADMT_T[status]);
+    var totalTax = incomeTax + seTax + admt;
+
+    var taxAfterWh = max0(totalTax - withheld);
+    var safe90 = SAFE_90 * totalTax;
+    var mult = priorHigh ? 1.10 : 1.00;
+    var safePrior = priorTax * mult;
+    var requiredAnnual = Math.min(safe90, safePrior);
+    var requiredAfterWh = max0(requiredAnnual - withheld);
+    var noPayment = false;
+    var reason = '';
+    if (requiredAfterWh <= 0) { requiredAfterWh = 0; noPayment = true; reason = 'withholding'; }
+    else if (taxAfterWh < SMALL) { requiredAfterWh = 0; noPayment = true; reason = 'small'; }
+    var quarterly = requiredAfterWh / 4;
+    var estQuarterly = taxAfterWh / 4;
+
+    // ---- warnings
+    if (net === 0 && wages === 0) {
+      warnings.push('Enter your expected 2027 net self-employment profit (Schedule C line 31) to see your estimate.');
+    }
+    if (net > 0 && seBaseRaw < SE_MIN) {
+      warnings.push('Net earnings from self-employment are under $400 (92.35% of ' + money(net) + ' = ' + money(seBaseRaw) + '), so no self-employment tax is due (Schedule SE line 4c).');
+    }
+    if (seTax > 0 && (wages >= SS_BASE || seEarnings > ssRemaining)) {
+      warnings.push('The 12.4% Social Security part of self-employment tax stops at $192,300 of combined 2027 wages and net earnings. Only ' + money(Math.min(seEarnings, ssRemaining)) + ' of your ' + money(seEarnings) + ' net earnings is taxed for Social Security.');
+    }
+    if (admt > 0) {
+      warnings.push('Additional Medicare Tax of 0.9% applies on wages plus net earnings above $' + ADMT_T[status].toLocaleString('en-US') + ' for your filing status (Form 8959).');
+    }
+    if (wages > 200000) {
+      warnings.push('Your employer withholds the 0.9% Additional Medicare Tax on wages above $200,000 regardless of filing status. Include that withholding in the withheld field so it is credited.');
+    }
+    if (includeQbi && qbiBase > 0 && taxableBeforeQbi > QBI_T[status]) {
+      var msg = 'Your taxable income before the QBI deduction (' + money(taxableBeforeQbi) + ') is above the 2027 QBI threshold of ' + money(QBI_T[status]) + ' for ' + STATUS_NAME[status].toLowerCase() + '.';
+      if (taxableBeforeQbi > QBI_T[status] + QBI_R[status]) msg += ' The simplified 20% deduction shown is capped at 20% of taxable income, but above ' + money(QBI_T[status] + QBI_R[status]) + ' a specified service business (SSTB) may get no QBI deduction and other businesses face wage and capital limits.';
+      else msg += ' Inside the phase-in range, a specified service business (SSTB) loses part of the deduction and other businesses face wage and capital limits.';
+      msg += ' Verify the QBI deduction with a tax professional.';
+      warnings.push(msg);
+    }
+    if (priorTax === 0) {
+      warnings.push('With $0 of 2026 tax, the prior-year safe harbor is $0, so the calculator shows no required payments. That applies only if you had no 2026 tax liability, your 2026 tax year covered 12 months, and you were a U.S. citizen or resident for all of 2026 (IRC §6654(e)(2)).');
+    }
+    if (noPayment && reason === 'small' && priorTax > 0) {
+      warnings.push('Your 2027 tax after withholding is under $1,000, so no estimated tax payments are required (IRC §6654(e)(1)).');
+    }
+    if (noPayment && reason === 'withholding' && priorTax > 0 && net + wages > 0) {
+      warnings.push('Your 2027 withholding already covers the required annual payment (' + money(requiredAnnual) + '), so no estimated tax payments are required.');
+    }
+
+    return {
+      status: status, net: net, wages: wages, withheld: withheld, priorTax: priorTax, priorHigh: priorHigh, includeQbi: includeQbi,
+      seBaseRaw: seBaseRaw, seEarnings: seEarnings, ssRemaining: ssRemaining, seSs: seSs, seMedicare: seMedicare,
+      seTax: seTax, seDeduction: seDeduction, agi: agi, std: std, taxableBeforeQbi: taxableBeforeQbi,
+      qbiBase: qbiBase, qbiDeduction: qbiDeduction, taxable: taxable, incomeTax: incomeTax, admt: admt,
+      totalTax: totalTax, taxAfterWh: taxAfterWh, safe90: safe90, mult: mult, safePrior: safePrior,
+      requiredAnnual: requiredAnnual, requiredAfterWh: requiredAfterWh, noPayment: noPayment, reason: reason,
+      quarterly: quarterly, estQuarterly: estQuarterly, warnings: warnings
+    };
+  }
+
+  function render() {
+    var c = compute();
+
+    // ---- hero
+    if (c.noPayment) {
+      el('esHeroLabel').textContent = 'No estimated tax payments required for 2027';
+      el('esHeroValue').textContent = money(0);
+      if (c.reason === 'small') {
+        el('esHeroSub').textContent = 'Your 2027 tax after withholding is ' + money(c.taxAfterWh) + ' — under $1,000 (IRC §6654(e)(1)). Recheck during the year if your income rises.';
+      } else if (c.withheld > 0) {
+        el('esHeroSub').textContent = 'Your 2027 withholding of ' + money(c.withheld) + ' covers the required annual payment of ' + money(c.requiredAnnual) + '.';
+      } else {
+        el('esHeroSub').textContent = 'The required annual payment is ' + money(c.requiredAnnual) + '. See the note and warnings below before skipping payments.';
+      }
+    } else {
+      el('esHeroLabel').textContent = 'Required quarterly payment — safe harbor';
+      el('esHeroValue').textContent = money(c.quarterly);
+      el('esHeroSub').textContent = 'Pay ' + money(c.quarterly) + ' four times: Apr 15, 2027 · Jun 15, 2027 · Sep 15, 2027 · Jan 18, 2028 · Full 2027 estimate: ' + money(c.estQuarterly) + ' per quarter';
+    }
+
+    // ---- tiles
+    el('esHeroTotal').textContent = money(c.totalTax);
+    el('esHeroTotalSub').textContent = 'Income tax ' + money(c.incomeTax) + ' + SE tax ' + money(c.seTax) + ' + Additional Medicare ' + money(c.admt);
+    el('esTileSafe').textContent = money(c.requiredAnnual);
+    el('esTileSafeNote').textContent = 'Smaller of the two tests below \u00b7 25% due each quarter' + (c.withheld > 0 ? ' before withholding' : '');
+    el('esTile90').textContent = money(c.safe90);
+    el('esTile90Note').textContent = 'Current-year safe-harbor test (90% of 2027 tax)';
+    el('esTilePriorLabel').textContent = (c.priorHigh ? '110%' : '100%') + ' of 2026 total tax';
+    el('esTilePrior').textContent = money(c.safePrior);
+    el('esTilePriorNote').textContent = c.priorHigh ? '2026 AGI above $150,000 ($75,000 MFS) \u2014 110% test' : '2026 AGI $150,000 or less ($75,000 MFS) \u2014 100% test';
+    el('esTileFull').textContent = money(c.estQuarterly);
+    el('esTileFullNote').textContent = 'Paying the full ' + money(c.taxAfterWh) + ' estimate leaves no balance due in April 2028';
+
+    // ---- schedule
+    var req = money(c.quarterly), full = money(c.estQuarterly);
+    el('esQ1Req').textContent = req; el('esQ2Req').textContent = req; el('esQ3Req').textContent = req; el('esQ4Req').textContent = req;
+    el('esQ1Full').textContent = full; el('esQ2Full').textContent = full; el('esQ3Full').textContent = full; el('esQ4Full').textContent = full;
+    el('esTotalReq').textContent = money(c.requiredAfterWh);
+    el('esTotalFull').textContent = money(c.taxAfterWh);
+
+    // ---- breakdown
+    var rows = [
+      ['Net self-employment profit (Schedule C line 31)', money(c.net), 'Expected 2027 profit after business expenses', false],
+      ['Net earnings from self-employment (92.35%)', money(c.seEarnings), 'Schedule SE line 4a; only this share is taxed', false],
+      ['Self-employment tax — Social Security (12.4%)', money(c.seSs), 'On up to $192,300 minus W-2 Social Security wages', false],
+      ['Self-employment tax — Medicare (2.9%)', money(c.seMedicare), 'No wage limit', false],
+      ['Deduction for one-half of self-employment tax', '−' + money(c.seDeduction), 'Subtracted from income (Schedule 1 line 15)', false],
+      ['Adjusted gross income (expected 2027)', money(c.agi), 'Net profit + W-2 wages − half SE tax', false],
+      ['Standard deduction (2027)', money(c.std), 'Single $16,600 · MFJ $33,200 · HOH $24,925 · MFS $16,600', false],
+      ['Qualified business income deduction (20%)', c.includeQbi ? money(c.qbiDeduction) : '$0.00', c.includeQbi ? '20% of QBI, capped at 20% of taxable income' : 'Not included (box unchecked)', false],
+      ['Taxable income', money(c.taxable), 'AGI − standard deduction − QBI deduction', false],
+      ['Federal income tax (2027 rate schedule)', money(c.incomeTax), 'Rev. Proc. 2026-35 brackets for ' + STATUS_NAME[c.status].toLowerCase(), false],
+      ['Additional Medicare Tax (0.9%)', money(c.admt), 'Above $200,000 single/HOH · $250,000 MFJ · $125,000 MFS', false],
+      ['Total 2027 estimated tax', money(c.totalTax), 'Income tax + self-employment tax + Additional Medicare', true],
+      ['Federal income tax withheld from W-2 (2027)', money(c.withheld), 'Treated as paid evenly across the four due dates', false],
+      ['2027 tax after withholding', money(c.taxAfterWh), 'The full amount the 1040-ES payments should cover', false],
+      ['90% of 2027 estimated tax', money(c.safe90), 'First safe-harbor test', false],
+      [(c.priorHigh ? '110%' : '100%') + ' of 2026 total tax', money(c.safePrior), 'Second safe-harbor test (Form 1040 line 24)', false],
+      ['Required annual payment (smaller of the two)', money(c.requiredAnnual), 'IRC §6654(d)(1)(B)', false],
+      ['Remaining after withholding', money(c.requiredAfterWh), 'Line 14a of the 1040-ES worksheet', false],
+      ['Required quarterly payment (÷ 4)', money(c.quarterly), 'Due Apr 15 · Jun 15 · Sep 15, 2027 · Jan 18, 2028', true]
+    ];
+    var body = '';
+    for (var i = 0; i < rows.length; i++) {
+      var r = rows[i];
+      body += '<tr' + (r[3] ? ' class="es-total-row"' : '') + '><td data-label="Line">' + r[0] + '</td><td data-label="Amount">' + (r[3] ? '<strong>' + r[1] + '</strong>' : r[1]) + '</td><td data-label="How it is figured">' + r[2] + '</td></tr>';
+    }
+    el('esBreakdownBody').innerHTML = body;
+
+    // ---- warnings
+    var warn = el('esWarning');
+    if (c.warnings.length) {
+      warn.innerHTML = c.warnings.join('<br>');
+      warn.hidden = false;
+    } else {
+      warn.textContent = '';
+      warn.hidden = true;
+    }
+
+    // ---- note
+    var parts = [];
+    parts.push(money(c.net) + ' of net self-employment profit' + (c.wages > 0 ? ' and ' + money(c.wages) + ' of W-2 wages' : '') + ' (' + STATUS_NAME[c.status].toLowerCase() + ') produces ' + money(c.totalTax) + ' of estimated 2027 federal tax: ' + money(c.seTax) + ' self-employment tax and ' + money(c.incomeTax) + ' income tax' + (c.admt > 0 ? ' plus ' + money(c.admt) + ' Additional Medicare Tax' : '') + '.');
+    parts.push('The required annual payment is the smaller of ' + money(c.safe90) + ' (90% of 2027 tax) and ' + money(c.safePrior) + ' (' + (c.priorHigh ? '110%' : '100%') + ' of your 2026 tax): ' + money(c.requiredAnnual) + ', or ' + money(c.quarterly) + ' per quarter' + (c.withheld > 0 ? ' after crediting ' + money(c.withheld) + ' of withholding' : '') + '.');
+    parts.push('Paying the full estimate would be ' + money(c.estQuarterly) + ' per quarter.' + (c.requiredAfterWh + 0.005 < c.taxAfterWh ? ' Paying only the safe harbor leaves ' + money(c.taxAfterWh - c.requiredAfterWh) + ' to pay with your 2027 return in April 2028.' : ''));
+    parts.push('Assumes the 2027 standard deduction, the ' + (c.includeQbi ? '20% QBI deduction' : 'QBI deduction turned off') + ', no credits, no itemized deductions, no other income or adjustments, and no state tax. Not legal or tax advice.');
+    el('esNote').textContent = parts.join(' ');
+  }
+
+  ['esStatus', 'esProfit', 'esWages', 'esWithheld', 'esPriorTax', 'esPriorHigh', 'esQbi'].forEach(function (id) {
+    el(id).addEventListener('input', render);
+    el(id).addEventListener('change', render);
+  });
+  el('esReset').addEventListener('click', function () {
+    el('esStatus').value = 'single';
+    el('esProfit').value = '80000';
+    el('esWages').value = '0';
+    el('esWithheld').value = '0';
+    el('esPriorTax').value = '12000';
+    el('esPriorHigh').value = 'no';
+    el('esQbi').checked = true;
+    render();
+  });
+
+  render();
+})();
+
+</script>
+<script src="/assets/affiliate-config.js"></script>
+<script src="/assets/affiliate-widget.js"></script>
+<script src="/assets/monetize-kit.js?v=20270102a" defer></script>
+<button type="button" class="back-to-top" aria-label="Back to top" title="Back to top"><span aria-hidden="true">↑</span></button>
+<script src="/assets/back-to-top.js" defer></script>
+<script src="/search.js?v=20261231d" defer></script>
+</body>
+</html>

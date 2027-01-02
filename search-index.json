@@ -536,6 +536,38 @@
   "url": "/guides/schedule-c-deduction-checklist-calculator.html"
  },
  {
+  "id": "estimated-tax-1040-es",
+  "type": "guide",
+  "type_label": "Guide",
+  "title": "2027 Quarterly Estimated Tax Deadlines & Form 1040-ES Calculator",
+  "summary": "2027 quarterly estimated tax deadlines (April 15, June 15, September 15, 2027; January 18, 2028), 2027 tax brackets and standard deduction, self-employment tax up to the $192,300 wage base, the 90%/100%/110% safe harbor of IRC §6654, how to pay with Direct Pay or your Online Account, and a free Form 1040-ES calculator that outputs the payment for each quarter.",
+  "category": "Legal & Tax Guides",
+  "category_slug": "guides",
+  "tags": [
+   "Estimated Tax",
+   "Form 1040-ES",
+   "Quarterly Taxes",
+   "Safe Harbor",
+   "2027 Deadlines",
+   "Self-Employment Tax",
+   "QBI Deduction",
+   "Tax Calculator"
+  ],
+  "keywords": [
+   "1040-es 2027",
+   "2027 estimated tax due dates",
+   "estimated tax calculator",
+   "form 1040-es calculator",
+   "quarterly estimated tax 2027",
+   "110% safe harbor prior year tax",
+   "january 18 2028 estimated tax",
+   "2027 standard deduction",
+   "self-employment tax $192,300",
+   "how much to pay quarterly taxes"
+  ],
+  "url": "/guides/2027-estimated-tax-deadlines-1040-es-calculator.html"
+ },
+ {
   "id": "contractor-vs-employee-cost",
   "type": "guide",
   "type_label": "Guide",
