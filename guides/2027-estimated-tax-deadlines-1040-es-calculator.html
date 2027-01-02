@@ -1015,8 +1015,8 @@
     if (noPayment && reason === 'small' && priorTax > 0) {
       warnings.push('Your 2027 tax after withholding is under $1,000, so no estimated tax payments are required (IRC §6654(e)(1)).');
     }
-    if (noPayment && reason === 'withholding' && priorTax > 0 && net + wages > 0) {
-      warnings.push('Your 2027 withholding already covers the required annual payment (' + money(requiredAnnual) + '), so no estimated tax payments are required.');
+    if (noPayment && reason === 'withholding' && priorTax > 0 && net + wages > 0 && withheld > 0) {
+      warnings.push('Your 2027 withholding of ' + money(withheld) + ' already covers the required annual payment (' + money(requiredAnnual) + '), so no estimated tax payments are required.');
     }
 
     return {
